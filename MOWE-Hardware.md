@@ -1,3 +1,12 @@
+## Definitions
+
+- **Module**: A small PCB with a specific geometric shape (hexagon, pentagon, triangle, or rectangle). Each module is a single optical point.
+- **Optical point**: An optical transmitter, receiver, or transceiver centered on the top surface of a single module. It might consist of multiple LEDs, VCSELs, or PDs but it will still be considered as a single optical point for optical aperture calculations.
+- **Array**: Multiple modules soldered together form a single array. Arrays can be made flat, spherical or curved and they form continuous or discontinuous surfaces. A single array might even consist of separate "islands" connected together by wires short enough to facilitate error-free serial UART communications (< 1m).
+- **Frame**: Some arrays might need structural support and protection. This is done via plastic frames or hollow structures usually made using 3D printing.
+- **Terminal**: The array with its frame, attachments, cables and with/out a central controller constitute a complete optical communication terminal. 
+- **Optical resolution**: The distance between two adjacent optical points center-to-center. Arrays usually have homogeneous optical resolution across all modules.
+
 ## Available Modules
 MOWE hardware consists currently of the following modules:
 - [HO01R1](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R1.pdf): Hexagon receiver with VEMT3700 - 30mm optical resolution.
