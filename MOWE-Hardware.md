@@ -25,45 +25,62 @@ Top-Bottom 3D representation of MOWE modules. (Open image in a new tab for 1:1 s
 ## Optical Specifications
 | Module | HO01R1 | HO01R2 | HO02R0 | HO02R1 | PO01R0 | PO02R0 |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| LED wavelength | N/A | N/A | 850nm | 850nm | N/A | 850nm |  
-| LED angle of half sensitivity | N/A | N/A | ±10° | ±10° | N/A | ±10° |
-| PD wavelength | 850nm, 940nm | 850nm, 940nm | N/A | N/A | 850nm, 940nm | N/A |
-| PD angle of half sensitivity | ±60° | ±60° | N/A | N/A | ±60° | N/A |
+| **LED wavelength** | N/A | N/A | 850nm | 850nm | N/A | 850nm |  
+| **LED angle of half sensitivity** | N/A | N/A | ±10° | ±10° | N/A | ±10° |
+| **PD wavelength** | 850nm, 940nm | 850nm, 940nm | N/A | N/A | 850nm, 940nm | N/A |
+| **PD angle of half sensitivity** | ±60° | ±60° | N/A | N/A | ±60° | N/A |
 
+## Electrical Specifications
+This table provides some useful electrical characteristics for current MOWE modules. The streaming speed is achieved by direct memory access (DMA) and depends on the configured MCU clock frequency and USART baudrate. Probably, higher streaming speeds up to 2 or 4 Mbps can be achieved. The power consumption measurement is for the module active state and varies depending on whether the transmitter LEDs are on or off. Configuring the module to sleep or enter low power modes greatly reduces average and total power consumption.
+
+| Parameter | Value | 
+| ------ | ------ | 
+| **Array architecture** | Peer to peer |
+| **Streaming speed** | Up to 1 Mbps |
+| **MCU** | STM32F091RCT6 for 30mm modules|
+|     | STM32F091CBU6 for 20mm modules|
+| **Module power consumption** (mW) | 40-66 |
 
 ## Mechanical Specifications
-
+Module weight and cost are not to be taken precisely rather as rough estimates to aid in planning projects. Note that cost is calculated per module for a minimum order of 1000 pieces and varies considerably depending on your supplier.
+ 
+| Module | HO01R1 | HO01R2 | HO02R0 | HO02R1 | PO01R0 | PO02R0 |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| **Optical resolution** | 30mm | 20mm | 30mm | 20mm | 30mm | 30mm |  
+| **Module shape** | hexagon | hexagon | hexagon | hexagon | pentagon | pentagon |  
+| **Module thickness** | 3.2mm | 3.2mm | 3.2mm | 3.2mm | 3.2mm | 3.2mm |
+| **Module weight** | 2g | 1g | 2g | 1g | 2g | 2g |
+| **Module cost** | $4 | $4 | $4 | $4 | $4 | $4 |
 
 ## UART Connections (TX, RX)
 
 ### **HO01R1, HO02R0**
 | Name(TX Pin, RX Pin) | UART |
 | -------------------- | ---- |
-| P1 (PA_2, PA_3) | USART 2 |
-| P2 (PC_4, PC_5) | USART 3 |
-| P3 (PC_6, PC_7) | USART 7 |
-| P4 (PC_8, PC_9) | USART 8 |
-| P5 (PC_10, PC_11) | USART 4 |
-| P6 (PC_12, PD_2) | USART 5 |
+| **P1** (PA_2, PA_3) | USART 2 |
+| **P2** (PC_4, PC_5) | USART 3 |
+| **P3** (PC_6, PC_7) | USART 7 |
+| **P4** (PC_8, PC_9) | USART 8 |
+| **P5** (PC_10, PC_11) | USART 4 |
+| **P6** (PC_12, PD_2) | USART 5 |
 
 ### **HO01R2, HO02R1**
 | Name(TX Pin, RX Pin) | UART |
 | -------------------- | ---- |
-| P1 (PA_2, PA_3) | USART 2 |
-| P2 (PA_4, PA_5) | USART 6 |
-| P3 (PB_10, PB_11) | USART 3 |
-| P4 (PB_3, PB_4) | USART 5 |
-| P5 (PB_6, PB_7) | USART 1 |
-| P6 (PA_0, PA_1) | USART 4 |
+| **P1** (PA_2, PA_3) | USART 2 |
+| **P2** (PA_4, PA_5) | USART 6 |
+| **P3** (PB_10, PB_11) | USART 3 |
+| **P4** (PB_3, PB_4) | USART 5 |
+| **P5** (PB_6, PB_7) | USART 1 |
+| **P6** (PA_0, PA_1) | USART 4 |
 
 ### **PO01R0, PO02R0**
 | Name(TX Pin, RX Pin) | UART |
 | -------------------- | ---- |
-| P1 (PC_12, PD_2) | USART 5 |
-| P2 (PA_2, PA_3) | USART 2 |
-| P3 (PC_4, PC_5) | USART 3 |
-| P4 (PC_8, PC_9) | USART 8 |
-| P5 (PC_10, PC_11) | USART 4 |
-
+| **P1** (PC_12, PD_2) | USART 5 |
+| **P2** (PA_2, PA_3) | USART 2 |
+| **P3** (PC_4, PC_5) | USART 3 |
+| **P4** (PC_8, PC_9) | USART 8 |
+| **P5** (PC_10, PC_11) | USART 4 |
 
 ## Useful Datasheets
