@@ -22,29 +22,40 @@ MOWE hardware consists currently of the following modules:
 
 ## Electrical Specifications
 
-### UART Connections (TX, RX)
-**HO01R1, HO02R0**
-P1 (PA_2, PA_3) is connected to USART 2
-P2 (PC_4, PC_5) is connected to USART 3
-P3 (PC_6, PC_7) is connected to USART 7
-P4 (PC_8, PC_9) is connected to USART 8
-P5 (PC_10, PC_11) is connected to USART 4
-P6 (PC_12, PD_2) is connected to USART 5
-
-**HO01R2, HO02R1**
-P1 (PA_2, PA_3) is connected to USART 2
-P2 (PA_4, PA_5) is connected to USART 6
-P3 (PB_10, PB_11) is connected to USART 3
-P4 (PB_3, PB_4) is connected to USART 5
-P5 (PB_6, PB_7) is connected to USART 1
-P6 (PA_0, PA_1) is connected to USART 4
-
-**PO01R0, PO02R0**
-P1 (PC_12, PD_2) is connected to USART 5
-P2 (PA_2, PA_3) is connected to USART 2
-P3 (PC_4, PC_5) is connected to USART 3
-P4 (PC_8, PC_9) is connected to USART 8
-P5 (PC_10, PC_11) is connected to USART 4
 
 ## Mechanical Specifications
+
+
+## UART Connections (TX, RX)
+
+### **HO01R1, HO02R0**
+| Name(TX Pin, RX Pin) | UART |
+| -------------------- | ---- |
+| P1 (PA_2, PA_3) | USART 2 |
+| P2 (PC_4, PC_5) | USART 3 |
+| P3 (PC_6, PC_7) | USART 7 |
+| P4 (PC_8, PC_9) | USART 8 |
+| P5 (PC_10, PC_11) | USART 4 |
+| P6 (PC_12, PD_2) | USART 5 |
+
+### **HO01R2, HO02R1**
+| Name(TX Pin, RX Pin) | UART |
+| -------------------- | ---- |
+| P1 (PA_2, PA_3) | USART 2 |
+| P2 (PA_4, PA_5) | USART 6 |
+| P3 (PB_10, PB_11) | USART 3 |
+| P4 (PB_3, PB_4) | USART 5 |
+| P5 (PB_6, PB_7) | USART 1 |
+| P6 (PA_0, PA_1) | USART 4 |
+
+### **PO01R0, PO02R0**
+| Name(TX Pin, RX Pin) | UART |
+| -------------------- | ---- |
+| P1 (PC_12, PD_2) | USART 5 |
+| P2 (PA_2, PA_3) | USART 2 |
+| P3 (PC_4, PC_5) | USART 3 |
+| P4 (PC_8, PC_9) | USART 8 |
+| P5 (PC_10, PC_11) | USART 4 |
+
+
 ## Useful Datasheets
