@@ -18,6 +18,9 @@ MOWE hardware consists currently of the following modules:
 - [PO01R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO01R0.pdf): Pentagon receiver with VEMT3700 compatible with hexagons 30mm optical resolution.
 - [PO02R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO02R0.pdf): Pentagon transmitter with VSMY2850G compatible with hexagons 30mm optical resolution.
 
+![3D modules](MOWE/images/3dmodules.PNG)
+Top-Bottom 3D representation of MOWE modules
+
 ## Optical Specifications
 
 ## Electrical Specifications
