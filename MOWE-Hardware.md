@@ -11,11 +11,11 @@
 
 ## Available Modules
 MOWE hardware consists currently of the following modules:
-- [HO01R1](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R1.pdf): Hexagon receiver with VEMT3700 - 30mm optical resolution.
-- [HO01R2](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R2.pdf): Hexagon receiver with VEMT3700 - 20mm optical resolution.
+- [HO01R1](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R1.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 30mm optical resolution.
+- [HO01R2](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R2.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 20mm optical resolution.
 - [HO02R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO02R0.pdf): Hexagon transmitter with VSMY2850G - 30mm optical resolution.
 - [HO02R1](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO02R1.pdf): Hexagon transmitter with VSMY2850G - 20mm optical resolution.
-- [PO01R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO01R0.pdf): Pentagon receiver with VEMT3700 compatible with hexagons 30mm optical resolution.
+- [PO01R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO01R0.pdf): Pentagon receiver with VEMT3700/VEMT3700F compatible with hexagons 30mm optical resolution.
 - [PO02R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO02R0.pdf): Pentagon transmitter with VSMY2850G compatible with hexagons 30mm optical resolution.
 
 ![3D modules](https://github.com/Asaadkaadan/MOWE/blob/gh-pages/images/3dmodules.PNG)
@@ -23,8 +23,12 @@ MOWE hardware consists currently of the following modules:
 Top-Bottom 3D representation of MOWE modules. (Open image in a new tab for 1:1 scale.)
 
 ## Optical Specifications
-
-## Electrical Specifications
+| Module | HO01R1 | HO01R2 | HO02R0 | HO02R1 | PO01R0 | PO02R0 |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| LED wavelength | N/A | N/A | 850nm | 850nm | N/A | 850nm |  
+| LED angle of half sensitivity | N/A | N/A | ±10° | ±10° | N/A | ±10° |
+| PD wavelength | 850nm, 940nm | 850nm, 940nm | N/A | N/A | 850nm, 940nm | N/A |
+| PD angle of half sensitivity | ±60° | ±60° | N/A | N/A | ±60° | N/A |
 
 
 ## Mechanical Specifications
