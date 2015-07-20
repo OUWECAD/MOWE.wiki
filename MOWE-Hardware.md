@@ -20,7 +20,7 @@ MOWE hardware consists currently of the following modules:
 
 ![3D modules](https://github.com/Asaadkaadan/MOWE/blob/gh-pages/images/3dmodules.PNG)
 
-Top-Bottom 3D representation of MOWE modules (scale 1:1).
+Top-Bottom 3D representation of MOWE modules. (Open image in a new tab for 1:1 scale.)
 
 ## Optical Specifications
 
