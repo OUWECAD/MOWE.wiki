@@ -5,7 +5,7 @@
 - **Array**: Multiple modules soldered together form a single array. Arrays can be made flat, spherical or curved and they form continuous or discontinuous surfaces. A single array might even consist of separate "islands" connected together by wires short enough to facilitate error-free serial UART communications (< 1m).
 - **Frame**: Some arrays might need structural support and protection. This is done via plastic frames or hollow structures usually made using 3D printing.
 - **Terminal**: The array with its frame, attachments, cables and with/out a central controller constitute a complete optical communication terminal. 
-- **Optical resolution**: The distance between two adjacent optical points center-to-center. Arrays usually have homogeneous optical resolution across all modules.
+- **Optical resolution**: The distance between two adjacent optical points (modules) center-to-center. Arrays usually have homogeneous optical resolution across all modules.
 - **Edge pcb connectors**: Small areas of exposed copper positioned at module edges and sides for physically and electrically connecting adjacent modules. Larger edge connectors are used for power connection (Top:+3.3V, Bottom:GND), while smaller ones are used for signal connection and networking (Top:TXD, RXD).
 - **Array ports**: Called *serial ports* as well. These are the serial communication ports that connect each module to its neighbors. Named **P1** to **P6** in hexagons and **P1** to **P5** in pentagons. The default configuration for these ports is to have **TXD** on the top side and **RXD** on the bottom side. In order to connect two adjacent modules, the TXD and RXD lines must be internally swapped in one of them. This can be done easily in ST MCUs by updating the UART swap bit.
 
