@@ -5,3 +5,12 @@ This wiki is intended to gather all MOWE documentation, technical details, proje
 ## [MOWE Hardware](https://github.com/Asaadkaadan/MOWE/wiki/MOWE-Hardware)
 
 ## [MOWE Firmware](https://github.com/Asaadkaadan/MOWE/wiki/MOWE-Firmware)
+- **Updating Firmware**
+- **Command Line Parser (CLP) Commands**
+
+## MOWE Development Tools
+- **MOWE-Tandy Simulator**
+- **MOWE Automatic Topology Generator (ATG)**
+
+## Projects
+- Spherical omnidirectional receiver terminal (hexagons only)
