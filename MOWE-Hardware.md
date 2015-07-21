@@ -54,7 +54,7 @@ Module weight and cost are not to be taken precisely rather as rough estimates t
 
 Module mechanical dimensions can be obtained [here](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/MOWE%20Modules%20Mechanical%20Specifications.PDF).
 
-## UART Connections (TX, RX)
+## UART Connections
 
 ### **HO01R1, HO02R0**
 | Name(TX Pin, RX Pin) | UART |
