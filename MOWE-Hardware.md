@@ -86,3 +86,20 @@ Module mechanical dimensions can be obtained [here](https://github.com/OUWECAD/M
 | **P5** (PC_10, PC_11) | USART 4 |
 
 ## Useful Datasheets
+**MCU**
+- [STM32F091xB STM32F091xC datasheet](http://www.st.com/web/en/resource/technical/document/datasheet/DM00115237.pdf).
+- [STM32F091x reference manual](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00031936.pdf).
+- [STM32F0xx HAL drivers](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/user_manual/DM00122015.pdf).
+- [STM32 microcontroller system memory boot mode](http://www.st.com/web/en/resource/technical/document/application_note/CD00167594.pdf).
+- [USART protocol used in the STM32 bootloader](http://www.st.com/web/en/resource/technical/document/application_note/CD00264342.pdf).
+- [STM32F0xx in-application programming using the USART](http://www.st.com/web/en/catalog/tools/PF258152).
+
+**Optics**
+- [VSMY2850G High Speed Infrared Emitting Diodes](http://www.vishay.com/docs/83398/vsmy2850.pdf).
+- [VEMT3700 Silicon NPN Phototransistor](http://www.vishay.com/docs/81478/vemt3700.pdf).
+- [VEMT3700F Silicon NPN Phototransistor](http://www.vishay.com/docs/81584/vemt3700.pdf).
+- [TEMT7000 Silicon Phototransistor in 0805 Package](http://www.vishay.com/docs/81961/temt7000.pdf).
+- [Vixar 680nm Communications Grade VCSEL](http://vixarinc.com/pdf/680C-x001.pdf).
+- [Vixar 850nm Multi-Mode VCSEL](http://vixarinc.com/pdf/850M-0000-x002.pdf).
+- [Vixar 850nm Power Array VCSEL](http://vixarinc.com/pdf/2W-850nm-PA-datasheet.pdf).
+
