@@ -11,14 +11,14 @@
 
 ## Available Modules
 MOWE hardware consists currently of the following modules:
-- [HO01R1](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R1.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 30mm optical resolution.
-- [HO01R2](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO01R2.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 20mm optical resolution.
-- [HO02R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO02R0.pdf): Hexagon transmitter with VSMY2850G - 30mm optical resolution.
-- [HO02R1](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/HO02R1.pdf): Hexagon transmitter with VSMY2850G - 20mm optical resolution.
-- [PO01R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO01R0.pdf): Pentagon receiver with VEMT3700/VEMT3700F compatible with hexagons 30mm optical resolution.
-- [PO02R0](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/PO02R0.pdf): Pentagon transmitter with VSMY2850G compatible with hexagons 30mm optical resolution.
+- [HO01R1](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO01R1.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 30mm optical resolution.
+- [HO01R2](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO01R2.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 20mm optical resolution.
+- [HO02R0](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO02R0.pdf): Hexagon transmitter with VSMY2850G - 30mm optical resolution.
+- [HO02R1](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO02R1.pdf): Hexagon transmitter with VSMY2850G - 20mm optical resolution.
+- [PO01R0](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/PO01R0.pdf): Pentagon receiver with VEMT3700/VEMT3700F compatible with hexagons 30mm optical resolution.
+- [PO02R0](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/PO02R0.pdf): Pentagon transmitter with VSMY2850G compatible with hexagons 30mm optical resolution.
 
-![3D modules](https://github.com/Asaadkaadan/MOWE/blob/gh-pages/images/3dmodules.PNG)
+![3D modules](https://github.com/OUWECAD/MOWE/blob/gh-pages/images/3dmodules.PNG)
 
 Top-Bottom 3D representation of MOWE modules. (Open image in a new tab for 1:1 scale.)
 
@@ -52,7 +52,7 @@ Module weight and cost are not to be taken precisely rather as rough estimates t
 | **Module weight** | 2g | 1g | 2g | 1g | 2g | 2g |
 | **Module cost** | $4 | $4 | $4 | $4 | $4 | $4 |
 
-Module mechanical dimensions can be obtained [here](https://github.com/Asaadkaadan/MOWE/blob/master/Hardware/Modules/MOWE%20Modules%20Mechanical%20Specifications.PDF).
+Module mechanical dimensions can be obtained [here](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/MOWE%20Modules%20Mechanical%20Specifications.PDF).
 
 ## UART Connections (TX, RX)
 
