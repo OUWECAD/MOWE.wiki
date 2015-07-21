@@ -9,7 +9,7 @@ This wiki is intended to gather all MOWE documentation, technical details, proje
 - **Command Line Parser (CLP) Commands**
 
 ## MOWE Development Tools
-- **MOWE-Tandy Simulator**
+- **[MOWE-Tandy Simulator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator)**
 - **MOWE Automatic Topology Generator (ATG)**
 
 ## Projects
