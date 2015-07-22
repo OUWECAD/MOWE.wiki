@@ -3,7 +3,7 @@ The Automatic Topology Generator (ATG) is a MATLAB tool to graphically design a 
 You can check an example topology.h file [here](https://github.com/OUWECAD/MOWE/blob/master/Tools/MOWE%20ATG/topology.h).
 
 ### How to use the tool?
-Run the file "topogen.m".
+Run the file "topogen.m" in Matlab.
 
 ### Available commands:
 - `help` List of available commands.
