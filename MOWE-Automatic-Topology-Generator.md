@@ -10,9 +10,9 @@ Run the file "topogen.m".
 
     *Example*:
 
-        size 20mm
+        `size 20mm`
 
-        size 30mm
+        `size 30mm`
 
 - `hexamode` Define hexagon module orientation: horizontal or vertical (h/v).
 
