@@ -3,10 +3,10 @@ The Automatic Topology Generator (ATG) is a MATLAB tool to graphically design a 
 The tool generates two outputs: a Matlab figure showing the array configuration graphically where transmitter modules are shown in red and receiver ones in green; And a topology header file. The header file "topology.h" is used in the firmware to setup module part number, port swap configuration, and array topology for routing and inter-array communication routines. The same file is used to setup the [MOWE-Tandy Simulator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator).
 
 You can check an example topology.h file [here](https://github.com/OUWECAD/MOWE/blob/master/Tools/MOWE%20ATG/topology.h) that corresponds to the array below 
-![ATG graphical output](https://github.com/OUWECAD/MOWE/blob/master/Tools/MOWE%20ATG/output.PNG).
+![ATG graphical output](https://github.com/OUWECAD/MOWE/blob/master/Tools/MOWE%20ATG/Output.png).
 
 ### How to use the tool?
-Run the file "topogen.m" in Matlab.
+Run the script "topogen.m" in Matlab.
 
 ### Available commands:
 - `help` List of available commands.
