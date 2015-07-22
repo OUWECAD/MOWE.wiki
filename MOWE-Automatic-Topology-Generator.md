@@ -1,4 +1,4 @@
-The Automatic Topology Generator (ATG) is a MATLAB tool to graphically design a MOWE array and automatically generate all required configuration and topology files, saving developers a lot of tedious, error-prone work. The tool is particularly useful when dealing with predefined arrays, i.e., when the array topology is predefined in the module firmware. The output header file "topology.h" is used in the firmware to setup module part number, port swap configuration, and array topology for routing and inter-array communication routines.
+The Automatic Topology Generator (ATG) is a MATLAB tool to graphically design a MOWE array and automatically generate all required configuration and topology files, saving developers a lot of tedious, error-prone work. The tool is particularly useful when dealing with predefined arrays, i.e., when the array topology is predefined in the module firmware. The output header file "topology.h" is used in the firmware to setup module part number, port swap configuration, and array topology for routing and inter-array communication routines. You can check an example topology.h file [here](https://github.com/OUWECAD/MOWE/Tools/MOWE ATG/topology.h).
 
 ### How to use the tool?
 Run the file "topogen.m".
@@ -8,16 +8,21 @@ Run the file "topogen.m".
 
 - `size` Define module's optical resolution size (20mm/30mm).
 
-    *Example*:
-
-        `size 20mm`
-
-        `size 30mm`
+    *Example*: `size 20mm` `size 30mm`
 
 - `hexamode` Define hexagon module orientation: horizontal or vertical (h/v).
 
-    *Example*:
+    *Example*: `hexamode h` `hexamode v`
 
+- `add shape type px>my:py` Add a new module. Shape: hexagon or pentagon (hexa/penta). Type: transmitter or receiver (tx/rx). ort 'px' from this module connects to port 'py' from module 'my'.
+
+    *Example*: 	`add hexa tx` `add hexa rx p1>m1:p3` `add hexa tx p3>m2:p6`
+
+- `make filename` Generate the header topology file. If you do not specify a file name the default name 'topology.h' is used.
+
+    *Example*: 	`make topo_tri_10`
+
+- `exit` Quit the software.
 
 **Notes**:
 - The tool currently does not support pentagon modules.
