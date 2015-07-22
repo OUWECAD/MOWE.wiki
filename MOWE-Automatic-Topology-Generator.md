@@ -14,7 +14,7 @@ Run the file "topogen.m".
 
     *Example*: `hexamode h` `hexamode v`
 
-- `add shape type px>my:py` Add a new module. Shape: hexagon or pentagon (hexa/penta). Type: transmitter or receiver (tx/rx). ort 'px' from this module connects to port 'py' from module 'my'.
+- `add shape type px>my:py` Add a new module. Shape: hexagon or pentagon (hexa/penta). Type: transmitter or receiver (tx/rx). ort 'px' from this module connects to port 'py' from module 'my'. The software will check and warn you if the port is already taken by another module.
 
     *Example*: 	`add hexa tx` `add hexa rx p1>m1:p3` `add hexa tx p3>m2:p6`
 
@@ -24,6 +24,6 @@ Run the file "topogen.m".
 
 - `exit` Quit the software.
 
-**Notes**:
+## Notes:
 - The tool currently does not support pentagon modules.
 - The tool currently does not support curved arrays.
