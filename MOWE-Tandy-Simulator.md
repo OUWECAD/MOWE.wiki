@@ -1,15 +1,15 @@
 ####Table of Contents
-**[Introduction](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#introduction)**  
-**[Windows Setup](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#windows-setup)**  
-**[Loading Project Files Into Netbeans](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#loading-project-files-into-netbeans)**  
-**[Linux Setup](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#linux-setup)**  
-**[Coding](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#coding)**  
-**[Modifying topology.h](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#modifying-topologyh)**  
-**[Compiling](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#compiling)**  
-**[Uploading to Tandy](/#uploading-to-tandy)**  
+**[Introduction](#introduction)**  
+**[Windows Setup](#windows-setup)**  
+**[Loading Project Files Into Netbeans](#loading-project-files-into-netbeans)**  
+**[Linux Setup](#linux-setup)**  
+**[Coding](#coding)**  
+**[Modifying topology.h](#modifying-topologyh)**  
+**[Compiling](#compiling)**  
+**[Uploading to Tandy](#uploading-to-tandy)**  
 **[Running Code on Tandy](#running-code-on-tandy)**  
-**[Debugging on Tandy](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#debugging-on-tandy)**  
-**[Further Documentation](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#further-documentation)**  
+**[Debugging on Tandy](#debugging-on-tandy)**  
+**[Further Documentation](#further-documentation)**  
 
 ----
 ###Introduction
