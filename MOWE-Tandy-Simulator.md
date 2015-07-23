@@ -26,6 +26,30 @@ This documentation will guide you through developing, compiling, and running the
     * Under Window->Selection there is an option to allow righclicking to bring up a Windows-style menu rather than pasting your clipboard into the terminal, which you may want to enable if you primarily use Windows applications.
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Putty1.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Putty2.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Putty3.gif" width="500"> 
 
+2. To setup file transfer to the Tandy supercomputer via Windows, download and install [WinSCP](https://winscp.net/eng/download.php)  
+  1.  Configure WinSCP with the following settings:  
+    * File Protocol: SFTP
+    * Host name: transfer.tcs.tandysupercomputing.org
+    * Port Number: 22
+    * Username: the Tandy supercomputer username given to you’
+    * Password: leave blank!  For security reasons, you should not save your password here.  Instead, type it when prompted while logging on.  Once logged on, you can save it for the current session if prompted, so you don't have to enter it for each file transferred for the current session.
+    * Click save, and give your session a name to save these settings for later.  
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/WinSCP.gif" width="700">  
+
+3. To setup local a local IDE to code and compile, download and install [NetBeans](https://netbeans.org/).  (Optional; You can use your favored IDE instead, or simply code directly on Tandy if you feel comfortable using a basic text editor to write code)  
+    * NetBeans is a platform-independent IDE, available for Windows, Mac, and Linux, which is why I chose it for this example
+    * If using NetBeans, make sure to install the C/C++ module when prompted
+4. To provide a c compiler for Netbeans to use via gcc, download and install [Cygwin](https://cygwin.com/install.html).
+ 1. Required packages to add during install are: gcc-core, g++, make, gdb, openmpi - Cygwin should take of all required dependencies when these are selected.  (Note: the screenshot below shows search and selection of openmpi packages only, make sure to search for and select all required packages; only these 5 should be required, but feel free to add any additional packages from the Cygwin repository you may find useful)
+ 2. Add C:\cygwin(64)\bin (or wherever you installed Cygwin) to your Windows path:
+    * For Windows 8 go to ‘Edit the System Environment Variables’ in the start menu search box, then System Properties->advanced->environment variables->and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
+    * For Windows 7 right-click My Computer and go to Properties -> Advanced System Settings link -> Environment Variables button-> and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
+ 3. Restart your computer to apply path changes; this should enable Windows to access Cygwin via commandline from any directory.  You can check that this worked by typing “cygcheck –c Cygwin” from a Windows command prompt.  To check for module installation, type "gcc --version" "g++ --version" "make --version" and "gdb --version" from the command prompt.
+
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/CygwinOpenMPI.gif" width="800">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Path.gif" width="800">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Cygcheck.gif" width="600">
+
 ----
 ###Loading Project Files Into Netbeans
 test  
