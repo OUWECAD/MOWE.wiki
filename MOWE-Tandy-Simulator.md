@@ -2,43 +2,43 @@
 **[Introduction](#introduction)**  
 **[Windows Setup](#windows-setup)**  
 **[Loading Project Files Into Netbeans](#loading-project-files-into-netbeans)**  
-**[Linux Setup](#linux-setup)**
-**[Coding](#coding)**
-**[Modifying topology.h](#modifying-topology.h)**
-**[Compiling](#compiling)**
-**[Uploading to Tandy](#uploading-to-tandy)**
-**[Running Code on Tandy](#running-code-on-tandy)**
-**[Debugging on Tandy](#debugging-on-tandy)**
-**[Further Documentation](#further-documentation)**
+**[Linux Setup](#linux-setup)**  
+**[Coding](#coding)**  
+**[Modifying topology.h](#modifying-topologyh)**  
+**[Compiling](#compiling)**  
+**[Uploading to Tandy](#uploading-to-tandy)**  
+**[Running Code on Tandy](#running-code-on-tandy)**  
+**[Debugging on Tandy](#debugging-on-tandy)**  
+**[Further Documentation](#further-documentation)**  
 ----
-##Introduction
+##Introduction  
 
 ----
-##Windows Setup
+##Windows Setup  
 
 ----
-##Loading Project Files Into Netbeans
+##Loading Project Files Into Netbeans  
 
 ----
-##Linux Setup
+##Linux Setup  
 
 ----
-##Coding
+##Coding  
 
 ----
-##Modifying topology.h
+##Modifying topology.h  
 
 ----
-##Compiling
+##Compiling  
 
 ----
-##Uploading to Tandy
+##Uploading to Tandy  
 
 ----
-##Running Code on Tandy
+##Running Code on Tandy  
 
 ----
-##Debugging Code on Tandy
+##Debugging Code on Tandy  
 
 ----
-##Further Documentation
+##Further Documentation  
