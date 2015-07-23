@@ -1,8 +1,10 @@
 ####Table of Contents
-**[Introduction](#Introduction)**  
-**[Windows Setup](#Windows-Setup)**  
-**[Loading Project Files Into Netbeans](#Loading-Project-Files-Into-Netbeans)**  
-
+**[Introduction](#introduction)**  
+**[Windows Setup](#windows-setup)**  
+**[Loading Project Files Into Netbeans](#loading-project-files-into-netbeans)**  
+**[Introduction](#introduction)**
+**[Introduction](#introduction)**
+**[Introduction](#introduction)**
 ----
 ##Introduction
 
