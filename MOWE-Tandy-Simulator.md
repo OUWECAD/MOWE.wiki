@@ -6,8 +6,8 @@
 **[Coding](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#coding)**  
 **[Modifying topology.h](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#modifying-topologyh)**  
 **[Compiling](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#compiling)**  
-**[Uploading to Tandy](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#uploading-to-tandy)**  
-**[Running Code on Tandy](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#running-code-on-tandy)**  
+**[Uploading to Tandy](/#uploading-to-tandy)**  
+**[Running Code on Tandy](#running-code-on-tandy)**  
 **[Debugging on Tandy](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#debugging-on-tandy)**  
 **[Further Documentation](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#further-documentation)**  
 
