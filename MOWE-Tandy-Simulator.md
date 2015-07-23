@@ -1,7 +1,7 @@
 ####Table of Contents
-**[Introduction](/#introduction)**  
-**[Windows Setup](/#windows-setup)**  
-**[Loading Project Files Into Netbeans](/#loading-project-files-into-netbeans)**  
+**[Introduction](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#introduction)**  
+**[Windows Setup](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#windows-setup)**  
+**[Loading Project Files Into Netbeans](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#loading-project-files-into-netbeans)**  
 **[Linux Setup](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#linux-setup)**  
 **[Coding](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#coding)**  
 **[Modifying topology.h](/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator/#modifying-topologyh)**  
