@@ -12,34 +12,34 @@
 **[Further Documentation](#further-documentation)**  
 
 ----
-##Introduction  
+###Introduction  
 
 ----
-##Windows Setup  
+###Windows Setup  
 
 ----
-##Loading Project Files Into Netbeans  
+###Loading Project Files Into Netbeans  
 
 ----
-##Linux Setup  
+###Linux Setup  
 
 ----
-##Coding  
+###Coding  
 
 ----
-##Modifying topology.h  
+###Modifying topology.h  
 
 ----
-##Compiling  
+###Compiling  
 
 ----
-##Uploading to Tandy  
+###Uploading to Tandy  
 
 ----
-##Running Code on Tandy  
+###Running Code on Tandy  
 
 ----
-##Debugging Code on Tandy  
+###Debugging Code on Tandy  
 
 ----
-##Further Documentation  
+###Further Documentation  
