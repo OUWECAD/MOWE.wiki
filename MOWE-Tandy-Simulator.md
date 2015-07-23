@@ -1,21 +1,24 @@
-#Introduction
+####Table of Contents
 
-#Windows Setup
 
-#Loading Project Files Into Netbeans
+##Introduction
 
-#Linux Setup
+##Windows Setup
 
-#Coding
+##Loading Project Files Into Netbeans
 
-#Modifying topology.h
+##Linux Setup
 
-#Compiling
+##Coding
 
-#Uploading to Tandy
+##Modifying topology.h
 
-#Running Code on Tandy
+##Compiling
 
-#Debugging Code on Tandy
+##Uploading to Tandy
 
-#Further Documentation
+##Running Code on Tandy
+
+##Debugging Code on Tandy
+
+##Further Documentation
