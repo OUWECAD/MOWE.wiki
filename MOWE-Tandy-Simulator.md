@@ -2,9 +2,14 @@
 **[Introduction](#introduction)**  
 **[Windows Setup](#windows-setup)**  
 **[Loading Project Files Into Netbeans](#loading-project-files-into-netbeans)**  
-**[Introduction](#introduction)**
-**[Introduction](#introduction)**
-**[Introduction](#introduction)**
+**[Linux Setup](#linux-setup)**
+**[Coding](#coding)**
+**[Modifying topology.h](#modifying-topology.h)**
+**[Compiling](#compiling)**
+**[Uploading to Tandy](#uploading-to-tandy)**
+**[Running Code on Tandy](#running-code-on-tandy)**
+**[Debugging on Tandy](#debugging-on-tandy)**
+**[Further Documentation](#further-documentation)**
 ----
 ##Introduction
 
