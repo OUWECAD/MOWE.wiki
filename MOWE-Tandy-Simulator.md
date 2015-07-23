@@ -8,7 +8,7 @@
 **[Compiling](#compiling)**  
 **[Uploading to Tandy](#uploading-to-tandy)**  
 **[Running Code on Tandy](#running-code-on-tandy)**  
-**[Debugging on Tandy](#debugging-on-tandy)**  
+**[Debugging Code on Tandy](#debugging-code-on-tandy)**  
 **[Further Documentation](#further-documentation)**  
 
 ----
