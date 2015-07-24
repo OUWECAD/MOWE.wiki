@@ -24,7 +24,7 @@ This documentation will guide you through developing, compiling, and running the
     * Connection Type: SSH
     * Under Connection->SSH->X11 check ‘Enable X11 Forwarding’
     * Under Window->Selection there is an option to allow righclicking to bring up a Windows-style menu rather than pasting your clipboard into the terminal, which you may want to enable if you primarily use Windows applications.
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Putty1.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Putty2.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Putty3.gif" width="500"> 
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Putty1.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Putty2.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Putty3.gif" width="500"> 
 
 2. To setup file transfer to the Tandy supercomputer via Windows, download and install [WinSCP](https://winscp.net/eng/download.php)  
   1.  Configure WinSCP with the following settings:  
@@ -34,7 +34,7 @@ This documentation will guide you through developing, compiling, and running the
     * Username: the Tandy supercomputer username given to you’
     * Password: leave blank!  For security reasons, you should not save your password here.  Instead, type it when prompted while logging on.  Once logged on, you can save it for the current session if prompted, so you don't have to enter it for each file transferred for the current session.
     * Click save, and give your session a name to save these settings for later.  
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/WinSCP.gif" width="700">  
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/WinSCP.gif" width="700">  
 
 3. To setup local a local IDE to code and compile, download and install [NetBeans](https://netbeans.org/).  (Optional; You can use your favored IDE instead, or simply code directly on Tandy if you feel comfortable using a basic text editor to write code)  
     * NetBeans is a platform-independent IDE, available for Windows, Mac, and Linux, which is why I chose it for this example
@@ -46,9 +46,9 @@ This documentation will guide you through developing, compiling, and running the
     * For Windows 7 right-click My Computer and go to Properties -> Advanced System Settings link -> Environment Variables button-> and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
  3. Restart your computer to apply path changes; this should enable Windows to access Cygwin via commandline from any directory.  You can check that this worked by typing “cygcheck –c Cygwin” from a Windows command prompt.  To check for module installation, type "gcc --version" "g++ --version" "make --version" and "gdb --version" from the command prompt.
 
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/CygwinOpenMPI.gif" width="800">
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Path.gif" width="800">
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Images/Cygcheck.gif" width="600">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/CygwinOpenMPI.gif" width="800">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Path.gif" width="800">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Cygcheck.gif" width="600">
 
 ----
 ###Loading Project Files Into Netbeans
