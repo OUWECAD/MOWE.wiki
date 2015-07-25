@@ -7,7 +7,6 @@
 **[UART Connections](#uart-connections)**  
 **[Useful Datasheets](#useful-datasheets)**   
 
-
 ***
 
 ## Definitions
