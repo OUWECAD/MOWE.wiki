@@ -1,3 +1,15 @@
+##Table of Contents
+**[Definitions](#definitions)**  
+**[Available Modules](#available-modules)**  
+**[Optical Specifications](#optical-specifications)**  
+**[Electrical Specifications](#electrical-specifications)**  
+**[Mechanical Specifications](#mechanical-specifications)**  
+**[UART Connections](#uart-connections)**  
+**[Useful Datasheets](#useful-datasheets)**   
+
+
+***
+
 ## Definitions
 
 - **Module**: A small PCB with a specific geometric shape (hexagon, pentagon, triangle, or rectangle). Each module is a single optical point.
