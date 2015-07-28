@@ -52,11 +52,16 @@ This documentation will guide you through developing, compiling, and running the
 
 ----
 ###Loading Project Files Into Netbeans
-test  
+1. Unzip the files from hexboard-simulator-setup.zip into your desired loccal working directory.
+2. In Netbeans, go to file -> new project -> C/C++ -> C/C++ project with existing sources.  Select your working directory, then click finish to add the project to Netbeans.  Netbeans should automatically recognize and import the code and makefile, and run 'make clean' and 'make' to compile the project.  If Cygwin and Netbeans are set up correctly, the code should successfully compile.
+3. The only two files within the initial code that you should need to edit are comm_state_test.c and topology.h  comm_state_test.c is the simulation file itself, and topology.h describes the physical hardware setup and connections of the network you want to simulate.  Other files within hexboard-simulator-setup are primarily concerned with the simulation back-end, allowing comm_state_test hardware modules to interface properly with each other, and allowing the simulation to properly multithread itself and run on Tandy.  These should not need to be edited, but are required for the simulation to compile and run.
+
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Netbeans1.gif" width="600">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Netbeans2.gif" width="600">
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Netbeans3.gif" width="800">  
 
 ----
 ###Linux Setup
-test  
 
 
 ----
