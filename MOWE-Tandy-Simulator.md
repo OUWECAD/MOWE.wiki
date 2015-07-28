@@ -80,7 +80,6 @@ This documentation will guide you through developing, compiling, and running the
 ###Modifying topology.h
 Nothing here yet.  It's (next) on the to-do list!  
 
-
 ----
 ###Compiling  
 1. For Netbeans, simply rightclick the toplevel project in the projects window in the top-left of the screen and select ‘clean and build’.  This will run the ‘make clean’ and ‘make’ lines from the project’s Makefile.  The output window should show any coding errors, or signal a successful compile.  Make sure to delete any .exe files compiled during this process before uploading the project to Tandy, as these will not run in that environment and may interfere with compiling on Tandy.  (they probably won't run in Windows either, unless you built your own functional OpenMPI from [source](http://www.open-mpi.org/))
