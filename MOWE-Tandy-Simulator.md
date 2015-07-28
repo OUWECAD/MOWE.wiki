@@ -17,7 +17,7 @@ This documentation will guide you through developing, compiling, and running the
 
 ----  
 ###Windows Setup
-1. To setup access to the Tandy supercomputer via Windows, download and install [PuTTY](http://www.putty.org/)  
+1. To setup access to the Tandy supercomputer via Windows, download and install [PuTTY](http://www.putty.org/). If you already have an SSH client isntalled, you can use that instead.
   1.  Configure PuTTY with the following settings: (after configuration, type a name into Sessions->saved sessions and click save to save this PuTTY connection for later use).  
     * Host name: tcs.tandysupercomputing.org
     * Port: 22
@@ -26,7 +26,7 @@ This documentation will guide you through developing, compiling, and running the
     * Under Window->Selection there is an option to allow righclicking to bring up a Windows-style menu rather than pasting your clipboard into the terminal, which you may want to enable if you primarily use Windows applications.
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Putty1.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Putty2.gif" width="500"> <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Putty3.gif" width="500"> 
 
-2. To setup file transfer to the Tandy supercomputer via Windows, download and install [WinSCP](https://winscp.net/eng/download.php)  
+2. To setup file transfer to the Tandy supercomputer via Windows, download and install [WinSCP](https://winscp.net/eng/download.php). If you already have an SCP client isntalled, you can use that instead.  
   1.  Configure WinSCP with the following settings:  
     * File Protocol: SFTP
     * Host name: transfer.tcs.tandysupercomputing.org
@@ -62,22 +62,36 @@ This documentation will guide you through developing, compiling, and running the
 
 ----
 ###Linux Setup
-
+1. Any IDE that supports gcc and OpenMPI should work fine.  Make sure to install and setup these two packages, as well as g++ gdb and make.  Eclipse and Netbeans were both able to compile the simulation in a virtual machine.  You can run version checks from the command line to ensure correct installation, similar to the Windows checks above.  Your package manager should be able to pull all of these.  If OpenMPI is not available on your favored distribution, you may have to build it yourself from [source](http://www.open-mpi.org/)
+2. You will also need to be able to SSH and SFTP into the Tandy supercomputer to run and debug the simulation, so install appropriate clients.
+3. If you build your own version of OpenMPI from source and modify the configuration so that you are able to run multiple OpenMPI threads on a single core, you may be able to run the simulation locally.  That is beyond the scope of this documentation, however, which is focused on running the simulation on the Tandy supercomputer.  
 
 ----
 ###Coding
-test  
+1. There should only be two files in the project that you should have to edit:
+  * topology.h contains the physical setup and hardware connections of the MOWE network you want to simulate, including the number and of physical modules, and which modules they are connected to.  
+  * comm_state_test.c contains the actual simulation code.  This currently is an incomplete state-machine simulation.  You can either add in your own state for the simulator to enter into after the existing code, or modify it to suit your needs.
+  * These can be edited in Netbeans by doubleclicking clicking the appropriate file under the project tab once the source has been imported into Netbeans as a project.
+2. If you want to code directly on Tandy, instead of Netbeans or another locally installed IDE, the Tandy ssh interface supports vim, emacs and nano.  Navigate to your working directory and use ‘emacs comm_state_test.c’ to edit.  
 
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/NetbeansInterface.gif" width="800">
 
 ----
 ###Modifying topology.h
-test  
+Nothing here yet.  It's (next) on the to-do list!  
 
 
 ----
-###Compiling
-test  
+###Compiling  
+1. For Netbeans, simply rightclick the toplevel project in the projects window in the top-left of the screen and select ‘clean and build’.  This will run the ‘make clean’ and ‘make’ lines from the project’s Makefile.  The output window should show any coding errors, or signal a successful compile.  Make sure to delete any .exe files compiled during this process before uploading the project to Tandy, as these will not run in that environment and may interfere with compiling on Tandy.  (they probably won't run in Windows either, unless you built your own functional OpenMPI from [source](http://www.open-mpi.org/))
+2. To compile code on Tandy, SSH and login, then navigate to the project’s working directory.  Delete any .exe files you find, these are made by Windows compilers and are not needed.  You will need to load the required modules, then run the makefile with the following commands:
+  * module load gcc
+  * module load openmpi
+  * make clean
+  * make
+3. If, for some reason, your project compiles locally, but not on Tandy, you can edit comm_state_test.c directly on Tandy via emacs, vim, or nano, then try to recompile.  
 
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/CleanAndBuild.gif" width="800">  
 
 ----
 ###Uploading to Tandy
