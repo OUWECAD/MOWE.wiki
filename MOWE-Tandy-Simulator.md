@@ -137,10 +137,11 @@ This documentation will guide you through developing, compiling, and running the
 1. For catching memory leaks, buffer overflows, and coding inefficiencies, valgrind may be used as a mpirun option.  Note that valgrind may provide considerable output, and you may want to save this into a text file for later examination. For example (after loading gcc and mpi modules): 
   * mpirun –n 4 valgrind ./comm_state_test (runs comm_state_test on the local node with 4 boards using valgrind)
   * mpirun –n 4 valgrind ./comm_state_test > output.txt (runs comm_state_test on the local node with 4 boards using valgrind and saves the output to output.txt)  
-2. A parallel debugger is also available on Tandy for debugging simulation code running across multiple threads (multiple simulated boards).  Please ask Asaad for the directory location of this debugger if you need to access it.  
+2. A parallel debugger (Forge) is also available on Tandy for debugging simulation code running across multiple threads (multiple simulated boards).  Please ask Asaad for the directory location of this debugger if you need to access it.  
   * You will need [X11 Forwarding](#windows-setup) enabled in PuTTY to use Forge (the parallel debugger).  If you are followed the windows setup setups above, this should already be enabled.  
   * Before running the debugger through PuTTY, you will need a running X windows server.  Starting Xming (installed [earlier](#windows-setup)) before you start your PuTTY session will work fine (start->programs->Xming->Xming)
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Valgrind.gif" width="600">  
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Forge.gif" width="600">  
 
 ----
 ###Further Documentation  
