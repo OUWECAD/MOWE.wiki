@@ -77,8 +77,8 @@ This documentation will guide you through developing, compiling, and running the
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/NetbeansInterface.gif" width="800">
 
 ----
-###Modifying topology.h
-Nothing here yet.  It's (next) on the to-do list!  
+###Modifying topology.h  
+Please see the [MOWE-Automatic-Topology-Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) wiki documentation for more information on generating a topology.h file for the network you wish to simulate.  Once you have the desired topology.h file, you can place it in your local working Netbeans directory, and [upload it to you Tandy directory](#uploading-to-tandy).  
 
 ----
 ###Compiling  
