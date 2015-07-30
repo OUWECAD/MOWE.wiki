@@ -141,7 +141,7 @@ This documentation will guide you through developing, compiling, and running the
   * You will need [X11 Forwarding](#windows-setup) enabled in PuTTY to use Forge (the parallel debugger).  If you are followed the windows setup setups above, this should already be enabled.  
   * Before running the debugger through PuTTY, you will need a running X windows server.  Starting Xming (installed [earlier](#windows-setup)) before you start your PuTTY session will work fine (start->programs->Xming->Xming)
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Valgrind.gif" width="600">  
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Forge.gif" width="600">  
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Forge.gif" width="800">  
 
 ----
 ###Further Documentation  
