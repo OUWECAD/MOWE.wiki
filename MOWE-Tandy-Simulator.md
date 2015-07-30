@@ -131,10 +131,15 @@ Nothing here yet.  It's (next) on the to-do list!
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/bsubrun.gif" width="800">  
 
 ----
-###Debugging Code on Tandy 
-test  
-
+###Debugging Code on Tandy  
+1. For catching memory leaks, buffer overflows, and coding inefficiencies, valgrind may be used as a mpirun option.  Note that valgrind may provide considerable output, and you may want to save this into a text file for later examination. For example (after loading gcc and mpi modules): 
+  * mpirun –n 4 valgrind ./comm_state_test (runs comm_state_test on the local node with 4 boards using valgrind)
+  * mpirun –n 4 valgrind ./comm_state_test > output.txt (runs comm_state_test on the local node with 4 boards using valgrind and saves the output to output.txt)  
+2. A parallel debugger is also available on Tandy for debugging simulation code running across multiple threads (multiple simulated boards).  Please ask Asaad for the directory location of this debugger if you need to access it.  
+  * You will need [X11 Forwarding](#windows-setup) enabled in PuTTY to use Forge (the parallel debugger).  If you are followed the windows setup setups above, this should already be enabled.  
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Valgrind.gif" width="600">  
 
 ----
-###Further Documentation
-test  
+###Further Documentation  
+[NetBeans Documentation](https://netbeans.org/community/releases/80/cpp-setup-instructions.html) - Contains information regarding NetBeans C setup - most of this was already covered here.  
+[Using the Tandy Supercomputer](http://portal.tandysupercomputing.org/display/desktop/Using+Tandy) - most of this has been covered above, but this might be a useful reference if you need to run on multiple nodes or see what libraries are available on Tandy.  
