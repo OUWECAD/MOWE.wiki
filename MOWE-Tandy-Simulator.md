@@ -140,7 +140,7 @@ This documentation will guide you through developing, compiling, and running the
 2. A parallel debugger (Forge) is also available on Tandy for debugging simulation code running across multiple threads (multiple simulated boards).  Please ask Asaad for the directory location of this debugger if you need to access it.  
   * You will need [X11 Forwarding](#windows-setup) enabled in PuTTY to use Forge (the parallel debugger).  If you are followed the windows setup setups above, this should already be enabled.  
   * Before running the debugger through PuTTY, you will need a running X windows server, such as Xming (installed [earlier](#windows-setup)).  When using Forge, start Xming (start->programs->Xming->Xming) before you begin your PuTTY session.    
-<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Forge.gif" width="800">  
+<img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Forge.gif" width="900">  
 
 ----
 ###Further Documentation  
