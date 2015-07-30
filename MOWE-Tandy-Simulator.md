@@ -44,7 +44,8 @@ This documentation will guide you through developing, compiling, and running the
  2. Add C:\cygwin(64)\bin (or wherever you installed Cygwin) to your Windows path:
     * For Windows 8 go to ‘Edit the System Environment Variables’ in the start menu search box, then System Properties->advanced->environment variables->and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
     * For Windows 7 right-click My Computer and go to Properties -> Advanced System Settings link -> Environment Variables button-> and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
- 3. Restart your computer to apply path changes; this should enable Windows to access Cygwin via commandline from any directory.  You can check that this worked by typing “cygcheck –c Cygwin” from a Windows command prompt.  To check for module installation, type "gcc --version" "g++ --version" "make --version" and "gdb --version" from the command prompt.
+ 3. Restart your computer to apply path changes; this should enable Windows to access Cygwin via commandline from any directory.  You can check that this worked by typing “cygcheck –c Cygwin” from a Windows command prompt.  To check for module installation, type "gcc --version" "g++ --version" "make --version" and "gdb --version" from the command prompt.  
+5. Finally, to provide a X server in Windows to use the Tandy debugger, [download](http://sourceforge.net/projects/xming/) and install [Xming](http://sourceforge.net/projects/xming/).  The Default install setting should be fine here.  
 
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/CygwinOpenMPI.gif" width="800">
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Path.gif" width="800">
@@ -138,6 +139,7 @@ This documentation will guide you through developing, compiling, and running the
   * mpirun –n 4 valgrind ./comm_state_test > output.txt (runs comm_state_test on the local node with 4 boards using valgrind and saves the output to output.txt)  
 2. A parallel debugger is also available on Tandy for debugging simulation code running across multiple threads (multiple simulated boards).  Please ask Asaad for the directory location of this debugger if you need to access it.  
   * You will need [X11 Forwarding](#windows-setup) enabled in PuTTY to use Forge (the parallel debugger).  If you are followed the windows setup setups above, this should already be enabled.  
+  * Before running the debugger through PuTTY, you will need a running X windows server.  Starting Xming (installed [earlier](#windows-setup)) before you start your PuTTY session will work fine (start->programs->Xming->Xming)
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Valgrind.gif" width="600">  
 
 ----
