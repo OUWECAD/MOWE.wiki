@@ -78,7 +78,8 @@ This documentation will guide you through developing, compiling, and running the
 
 ----
 ###Modifying topology.h  
-Please see the [MOWE-Automatic-Topology-Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) wiki documentation for more information on generating a topology.h file for the network you wish to simulate.  Once you have the desired topology.h file, you can place it in your local working Netbeans directory, and [upload it to you Tandy directory](#uploading-to-tandy).  
+1. Please see the [MOWE-Automatic-Topology-Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) wiki documentation for more information on generating a topology.h file for the network you wish to simulate.  Once you have the desired topology.h file, you can place it in your local working Netbeans directory, and [upload it to your Tandy directory](#uploading-to-tandy).  
+2. Sample topology.h files for small (7 node), medium (X nodes), and large (X nodes) fully-connected networks may be found at XXXX (coming soon!)  
 
 ----
 ###Compiling  
