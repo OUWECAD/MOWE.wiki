@@ -45,7 +45,7 @@ This documentation will guide you through developing, compiling, and running the
     * For Windows 8 go to ‘Edit the System Environment Variables’ in the start menu search box, then System Properties->advanced->environment variables->and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
     * For Windows 7 right-click My Computer and go to Properties -> Advanced System Settings link -> Environment Variables button-> and add ;C:\cygwin(64)\bin to the end of the value of Path under ‘System Variables’  Make sure to edit the Path entry under 'System variables' and not the one under 'User Variables'
  3. Restart your computer to apply path changes; this should enable Windows to access Cygwin via commandline from any directory.  You can check that this worked by typing “cygcheck –c Cygwin” from a Windows command prompt.  To check for module installation, type "gcc --version" "g++ --version" "make --version" and "gdb --version" from the command prompt.  
-5. Finally, to provide a X server in Windows to use the Tandy debugger, [download](http://sourceforge.net/projects/xming/) and install [Xming](http://sourceforge.net/projects/xming/).  The Default install setting should be fine here.  
+5. Finally, to provide a X server in Windows to use the Tandy debugger, [download](http://sourceforge.net/projects/xming/) and install [Xming](http://sourceforge.net/projects/xming/).  The Default install settings should be fine here.  
 
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/CygwinOpenMPI.gif" width="800">
 <img src="https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/Path.gif" width="800">
