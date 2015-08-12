@@ -24,7 +24,8 @@ Run the script "topogen.m" in Matlab.
 
     *Example*: 	`add hexa tx` `add hexa rx p1>m1:p3` `add hexa tx p3>m2:p6`
 
-- `make filename` Generate the header topology file. If you do not specify a file name the default name 'topology.h' is used.
+- `make mcu filename` Generate the header topology file for MCU firmware. If you do not specify a filename the default name 'topology.h' is used.
+- `make sim filename` Generate the header topology file for MOWE-Tandy simulator. If you do not specify a filename the default name 'topology.h' is used.
 
     *Example*: 	`make topo_tri_10`
 
