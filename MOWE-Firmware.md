@@ -17,7 +17,7 @@ MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. 
 - **Local Apps.**: Contains all application-level routines running locally on the module, including the main.c file and any user applications.
 - **Distributed Apps.**: This section is intended for user applications that run in a distributed manner, i.e., on multiple modules simultaneously.
 
-![Firmware Overview](https://github.com/OUWECAD/MOWE/Documentation/Images/overview.png)
+![Firmware Overview](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/overview.png)
 
 ## Array Operating System
 
