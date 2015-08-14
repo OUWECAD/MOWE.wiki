@@ -19,7 +19,7 @@ MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. 
 
 ![Firmware Overview](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/overview.png)
 
-There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found here.
+There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found [here](Updating and Debugging Firmware).
 
 ## Array Operating System
 
