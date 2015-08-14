@@ -36,7 +36,8 @@ uVision and most other development IDEs allow you to define different targets to
 1. In the **Target** tab, change the **Name of Executable** to match the new target name and make sure **Create HEX File** is enabled if you want to update firmware via module serial ports.
 2. In the **C/C++** tab, add a semicolon and the sequential module name preceded by underscore, e.g., `,_module_2`, to the **Preprocessor Symbols** define. You can chose the compiler optimization level in this tab too. It is better to use **Level 1** optimization or lower if you plan to debug the code.
 
-Using the **Batch Build** command in uVision you can compile firmware for all your modules (or selected ones) in one click. When you compile multiple targets at once, it is always better to choose **Rebuild** instead of the **Build** command to make sure all recent code changes have been captured in the compiled firmware.
+Using the **Batch Build** command in uVision you can compile firmware for all your modules (or selected ones) in one click. When you compile multiple targets at once, it is always better to choose **Rebuild** instead of the **Build** command to make sure all recent code changes have been captured in the compiled firmware. 
+If you want to compile in different ARM IDEs such as IAR, CooCox, and others, make sure to add the module identification symbol `_module_i` to preprocessor defines.
 
 ## Array Operating System
 
