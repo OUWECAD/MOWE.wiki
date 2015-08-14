@@ -19,7 +19,19 @@ MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. 
 
 ![Firmware Overview](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/overview.png)
 
-There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found [here](Updating and Debugging Firmware).
+There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found [here](https://github.com/OUWECAD/MOWE/wiki/Updating-and-Debugging-Firmware).
+
+### Compiling with Keil uVision 
+Follow these steps to compile the project successfully:
+
+1. Download latest release from the GitHub repository [here](https://github.com/OUWECAD/MOWE).
+
+2. You will find firmware source code and uVision project files inside the folder _Firmware_.
+
+3. Rename the file _MOWE_ProjectX.uvprojx_ to any other name and double click to open in uVision.
+
+4. Create your _topology.h_ file yourself or generate it using MOWE ATG and copy it into the folder _Firmware/AOS_.
+
 
 ## Array Operating System
 
