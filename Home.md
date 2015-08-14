@@ -19,7 +19,7 @@ We recommend soldering 2-pin, 2.54mm male header [connectors](http://www.digikey
 
 ![connection](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/conn2.png)
 
-Right-angle, 2.54mm male [connectors](http://www.digikey.com/product-detail/en/961102-5604-AR/3M9467-ND/2071508) can be used as well to access the smd pads inside the module (R, B, C and D). 
+Right-angle, 2.54mm male [connectors](http://www.digikey.com/product-detail/en/961102-5604-AR/3M9467-ND/2071508) can be used as well to access the smd pads inside the module (R, B, C and D). Some ribbon jumper wires might come very handy when prototyping with the modules. You can get some [here](http://www.digikey.com/product-detail/en/MIKROE-511/1471-1230-ND/4495594), [here](http://www.digikey.com/product-detail/en/MIKROE-513/1471-1232-ND/4495596) and [here](http://www.digikey.com/product-detail/en/MIKROE-512/1471-1231-ND/4495595).
 
 
 ## MOWE Development Tools
