@@ -1,6 +1,15 @@
 # Welcome to the MOWE wiki!
 
-This wiki is intended to gather all MOWE documentation, technical details, projects, algorithms, etc. If you find something missing, unclear, or spot any mistakes please let us know. We also welcome your suggestions and contributions for improving this project.
+### This wiki is intended to gather all MOWE documentation, technical details, projects, algorithms, etc. If you find something missing, unclear, or spot any mistakes please let us know. We also welcome your suggestions and contributions for improving this project.
+
+##Table of Contents
+**[Setup and Connection](#setup-and-connection)**  
+**[MOWE Hardware](#mowe-hardware)**   
+**[MOWE Firmware](#mowe-firmware)**  
+**[MOWE Development Tools](#mowe-development-tools)**  
+**[MOWE Projects](#mowe-projects)**  
+
+***
 
 ## Setup and Connection
 The array is built by soldering multiple modules adjacent to each other as shown below. Only these red-marked solder joints are required on both sides. The bigger ones for power connection and the smaller ones for signaling. You can solder the other joints as well to gain stronger physical connection. Any one of the free serial ports can be used to stream in/out the array to pc or other devices. Note that all modules are running in parallel and thus multiple simultaneous connections to the outside world are possible. _Please read an important note about which ports can be used for firmware update [here](https://github.com/OUWECAD/MOWE/wiki/Updating-and-Debugging-Firmware)_.
@@ -33,18 +42,20 @@ Choose the appropriate virtual com port and baudrate in RealTerm. We recommend u
 
 ![connection](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/conn3.png)
 
-You can use any port and any module. Just open the port on your serial terminal software and hit **Enter**. Type `help` to get a list of available commands and `info` to get module and array information as well as firmware version and compile date. Modules are given unique IDs in the form #xxx and each module can be named with an alias (9 characters long). You can use the alias wherever the module ID is used.
+You can use any port and any module. Just open the port on your serial terminal software and hit **Enter**. Read more about [CLP](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware#command-line-parser) and its [commands](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
+
+![connection](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/conn4.png)
 
 
+## MOWE Hardware
+MOWE Hardware wiki can be found [here](https://github.com/OUWECAD/MOWE/wiki/MOWE-Hardware).
 
-
-## [MOWE Hardware](https://github.com/OUWECAD/MOWE/wiki/MOWE-Hardware)
-
-## [MOWE Firmware](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware)
+## MOWE Firmware
+MOWE Firmware wiki can be found [here](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware).
 
 ## MOWE Development Tools
 - **[MOWE-Tandy Simulator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator)**
 - **[MOWE Automatic Topology Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) (ATG)**
 
-## Projects
+## MOWE Projects
 - Spherical omnidirectional receiver terminal (hexagons only)
