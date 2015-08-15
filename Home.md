@@ -42,7 +42,7 @@ Choose the appropriate virtual com port and baudrate in RealTerm. We recommend u
 
 ![connection](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/conn3.png)
 
-You can use any port and any module. Just open the port on your serial terminal software and hit **Enter**. Read more about [CLP](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware#command-line-parser) and its [commands](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
+You can use any port and any module. Just open the port on your serial terminal software and hit **Enter**. Read more about [CLP](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware#command-line-parser) and its [commands](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands). RealTerm, similar to most terminal software, can log incoming data to text or binary files and read from files and transmit at various rates (maximum transmit speed is in the range of kbps).
 
 ![connection](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/conn4.png)
 
