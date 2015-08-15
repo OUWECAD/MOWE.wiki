@@ -2,12 +2,6 @@
 
 This wiki is intended to gather all MOWE documentation, technical details, projects, algorithms, etc. If you find something missing, unclear, or spot any mistakes please let us know. We also welcome your suggestions and contributions for improving this project.
 
-## [MOWE Hardware](https://github.com/OUWECAD/MOWE/wiki/MOWE-Hardware)
-
-## [MOWE Firmware](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware)
-- **Updating Firmware**
-- **Command Line Parser (CLP) Commands**
-
 ## Setup and Connection
 The array is built by soldering multiple modules adjacent to each other as shown below. Only these red-marked solder joints are required on both sides. The bigger ones for power connection and the smaller ones for signaling. Any one of the free serial ports can be used to stream in/out the array to pc or other devices. Note that modules are running in parallel and thus multiple simultaneous connections to the outside world are possible.
 
@@ -21,6 +15,19 @@ We recommend soldering 2-pin, 2.54mm male header [connectors](http://www.digikey
 
 Right-angle, 2.54mm male [connectors](http://www.digikey.com/product-detail/en/961102-5604-AR/3M9467-ND/2071508) can be used as well to access the smd pads inside the module (R, B, C and D). Some ribbon jumper wires might become very handy when prototyping with the modules. You can get some [here](http://www.digikey.com/product-detail/en/MIKROE-511/1471-1230-ND/4495594), [here](http://www.digikey.com/product-detail/en/MIKROE-513/1471-1232-ND/4495596) and [here](http://www.digikey.com/product-detail/en/MIKROE-512/1471-1231-ND/4495595).
 
+Choose the appropriate virtual com port and baudrate in RealTerm. We recommend using the settings shown in the picture below.Default MOWE baudrates are:
+
+- **115200** for CLP communication.
+
+- **921600** for DMA streams generated using `stream `command.
+
+- **57600** for firmware update using ST bootloader.
+
+![connection](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/conn3.png)
+
+## [MOWE Hardware](https://github.com/OUWECAD/MOWE/wiki/MOWE-Hardware)
+
+## [MOWE Firmware](https://github.com/OUWECAD/MOWE/wiki/MOWE-Firmware)
 
 ## MOWE Development Tools
 - **[MOWE-Tandy Simulator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Tandy-Simulator)**
