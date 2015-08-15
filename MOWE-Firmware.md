@@ -44,6 +44,7 @@ If you want to compile in different ARM IDEs such as IAR, CooCox, and others, ma
 
 ## Command Line Parser
 
+Type `help` to get a list of available commands and `info` to get module and array information as well as firmware version and compile date. Modules are given unique IDs in the form #xxx and each module can be named with an alias (9 characters long). You can use the alias wherever the module ID is used.
 ### Target Identifiers (TIDs)
 
 ## Direct Memory Access Streams
