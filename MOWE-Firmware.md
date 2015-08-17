@@ -1,5 +1,6 @@
 ##Table of Contents
 **[Firmware Overview](#firmware-overview)**  
+**[Compiling with Keil uVision](#compiling-with-keil-uvision)**  
 **[Array Operating System](#array-operating-system)**   
 **[Command Line Parser](#command-line-parser)**  
 **[Direct Memory Access Streams](#direct-memory-access-streams)**  
@@ -22,7 +23,7 @@ MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. 
 There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found [here](https://github.com/OUWECAD/MOWE/wiki/Updating-and-Debugging-Firmware).
 
 ### Compiling with Keil uVision 
-Follow these steps to compile the project successfully:
+Keil uVision is a powerful ARM development IDE. You can download an evaluation version [here](https://www.keil.com/download/product/) by choosing MDK-ARM. Please note that the evaluation version is locked to 32kb code size and cannot compile or debug current MOWE firmware with all its features enabled. You can still view all the files, however. Alternatively, you can use a lower-end, free ARM compiler and IDE like [CooCox CoIDE](http://www.coocox.org/). Follow these steps to compile the project in uVision successfully:
 
 1. Download latest release from the GitHub repository [here](https://github.com/OUWECAD/MOWE).
 2. You will find firmware source code and uVision project files inside the folder _Firmware_.
@@ -38,6 +39,8 @@ uVision and most other development IDEs allow you to define different targets to
 
 Using the **Batch Build** command in uVision you can compile firmware for all your modules (or selected ones) in one click. When you compile multiple targets at once, it is always better to choose **Rebuild** instead of the **Build** command to make sure all recent code changes have been captured in the compiled firmware. 
 If you want to compile in different ARM IDEs such as IAR, CooCox, and others, make sure to add the module identification symbol `_module_i` to preprocessor defines.
+
+Command Line Parser (CLP) commands can be enabled or disabled individually in the firmware build. This feature helps making the firmware size smaller by disabling unneeded commands. Especially if you are using the evaluation version of uVision. Compiling with all commands generates currently about 45kb code size. To enable/disable individual commands, open the file _aos_clp.c_ and open the tab **Configuration Wizard** where you use checkboxes to enable/disable the commands and changes will show up automatically in the source file. Then, save and compile the project again. The **Configuration Wizard** is a particular feature of uVision. If you are using another compiler, you can directly modify the commands directives in the source file.
 
 ## Array Operating System
 
@@ -63,7 +66,5 @@ The command line parser (CLP) processes user input from a serial terminal and ex
   * The keyword `all` which means all possible modules. When a command is front-end-specific, the keyword `all` means all transmitters or all receivers.
 
 A detailed list of all CLP commands and their coefficients can be found [here](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
-
-### Target Identifiers (TIDs)
 
 ## Direct Memory Access Streams
