@@ -48,7 +48,7 @@ Command Line Parser (CLP) commands can be enabled or disabled individually in th
 ## Command Line Parser
 The command line parser (CLP) processes user input from a serial terminal and executes various _commands_. The _commands_ are used to adjust module and array parameters, test the module, stream in/out at specific rates, stream using DMAs, update firmware, etc. Developers can enable or disable specific commands in their firmware compilation. Please check [Compiling with Keil uVision](#compiling-with-keil-uvision ) for more details. For information about connecting to the CLP, please check the [Setup and Connection](https://github.com/OUWECAD/MOWE/wiki#setup-and-connection) wiki. Here are some quick facts about CLP:
 
-- All commands and their coefficients are lowercase.
+- All commands and their parameters are lowercase.
 - Type `help` to get a list of available commands in this firmware compilation. 
 - Type `info` to get module and array information such as array topology, module ports and DMAs status, firmware version and compile date. 
 - Type `status` to get the ports and DMAs status in the current module (which port is streaming and which DMA channel is used).
@@ -57,7 +57,7 @@ The command line parser (CLP) processes user input from a serial terminal and ex
 - Each module can be named with an alias (9 characters long). You may use the alias wherever the module ID is used.
 - All module IDs and aliases are checked against a database. If they are wrong the message `Wrong syntax! Please check the user manual.` is displayed.
 - All commands are checked for syntax and if they are wrong the message `Unknown command!` is displayed.
-- All command coefficients are checked for syntax and if they are wrong the message `Wrong syntax! Please check the user manual.` is displayed. In some commands, more detailed error messages are displayed.
+- All command parameters are checked for syntax and if they are wrong the message `Wrong syntax! Please check the user manual.` is displayed. In some commands, more detailed error messages are displayed.
 - Some commands are nonspecific, i.e., they work on both transmitter and receiver modules, while others are front-end-specific that work only on a single type of modules.
 - All commands have Target IDentifiers (TIDs) that specify which modules the command targets. For now, there are four TIDs but not all of them are supported in every command:
   * The module ID in the form `#xxx`.
