@@ -43,8 +43,22 @@ If you want to compile in different ARM IDEs such as IAR, CooCox, and others, ma
 
 
 ## Command Line Parser
+The command line parser (CLP) processes user input from a serial terminal and executes various _commands_. The _commands_ are used to adjust module and array parameters, test the module, stream in/out at specific rates, stream using DMAs, update firmware, etc. For information about connecting to the CLP, please check the [Setup and Connection](https://github.com/OUWECAD/MOWE/wiki#setup-and-connection) wiki. Here are some quick facts about CLP:
 
-Type `help` to get a list of available commands and `info` to get module and array information as well as firmware version and compile date. Modules are given unique IDs in the form #xxx and each module can be named with an alias (9 characters long). You can use the alias wherever the module ID is used.
+- Type `help` to get a list of available commands in this firmware compilation. 
+- Type `info` to get module and array information such as array topology, module ports and DMAs status, firmware version and compile date. 
+- Type `status` to get the ports and DMAs status in the current module (which port is streaming and which DMA channel is used).
+- Modules are given unique IDs in the form **#xxx** where **xxx** takes sequential values from 001 to 999. 
+- Each module can be named with an alias (9 characters long). You may use the alias wherever the module ID is used.
+- Some commands are nonspecific, i.e., they work on both transmitter and receiver modules, while others are front-end-specific that work only on a single type of modules.
+- All commands have Target IDentifiers (TIDs) that specify which modules the command targets. For now, there are four TIDs:
+  * The module ID in the form `#xxx`.
+  * The module `alias`.
+  * The keyword `me` which means the current module.
+  * The keyword `all` which means all possible modules. When a command is front-end-specific, the keyword `all` means all transmitters or all receivers.
+
+A detailed list of all CLP commands can be found [here](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
+
 ### Target Identifiers (TIDs)
 
 ## Direct Memory Access Streams
