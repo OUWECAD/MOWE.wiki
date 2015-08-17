@@ -52,7 +52,7 @@ The command line parser (CLP) processes user input from a serial terminal and ex
 - Type `help` to get a list of available commands in this firmware compilation. 
 - Type `info` to get module and array information such as array topology, module ports and DMAs status, firmware version and compile date. 
 - Type `status` to get the ports and DMAs status in the current module (which port is streaming and which DMA channel is used).
-- Use **CTRL+z** to cycle through the last five commands
+- Use **CTRL+z** to cycle through the last five commands.
 - Modules are given unique IDs in the form **#xxx** where **xxx** takes sequential values from 001 to 999. 
 - Each module can be named with an alias (9 characters long). You may use the alias wherever the module ID is used.
 - All module IDs and aliases are checked against a database. If they are wrong the message `Wrong syntax! Please check the user manual.` is displayed.
