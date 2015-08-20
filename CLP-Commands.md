@@ -20,3 +20,9 @@
 | **resume** | `resume #XXX` | Resume a stream/read/write process to/from module #XXX (ID/alias/me/all). | - | Under development |
 | **zerolevel** | `set zerolevel #XXX level\n\r` | Set the detector threshold for zeros in receiver #XXX (ID/alias/me/all) to the _level_ in ADC units. | - | Ready |
 | **onelevel** | `set onelevel #XXX level` | Set the detector threshold for ones in receiver #XXX (ID/alias/me/all) to the _level_ in ADC units. | - | Ready |
+| **reset** | `reset #XXX` | Reset module #XXX (ID/alias/me/all). | - | Ready |
+| **update** | `update #XXX` | Force module #XXX (ID/alias/me) into bootloader mode for firmware upgrade. | - | Ready |
+| **route** | `route #XXX #YYY` | Calculate the shortest route between two modules using Dijkstra's algorithm (source, destination). | - | Ready |
+| **pdmode** | `set pdmode #XXX analog/digital` | Set the photodiode mode in receiver #XXX (ID/alias/me/all) to _analog_ or _digital_. This applies to sampling and reading commands. Digital values will use the **onelevel** and **zerolevel** parameters. | - | Ready |
+| **ledmode** | `set ledmode #XXX analog/digital binary/ascii 8/16` | Set the front-end LED mode in transmitter #XXX (ID/alias/me/all) to output zeros and ones from the incoming stream directly (_digital_) or digitize the incoming stream using the **onelevel** and **zerolevel** parameters (_analog_). The stream is read as _binary_ or _ascii_ data and each sample is _8_ or _16_ bits. | - | Ready |
+| **com** | `com long/short` | Setup commands format _long_ or _short_. | - | Ready |
