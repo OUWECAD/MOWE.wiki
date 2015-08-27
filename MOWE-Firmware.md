@@ -43,7 +43,13 @@ If you want to compile in different ARM IDEs such as IAR, CooCox, and others, ma
 Command Line Parser (CLP) commands can be enabled or disabled individually in the firmware build. This feature helps making the firmware size smaller by disabling unneeded commands. Especially if you are using the evaluation version of uVision. Compiling with all commands generates currently about 45kb code size. To enable/disable individual commands, open the file _aos_clp.c_ and open the tab **Configuration Wizard** where you use checkboxes to enable/disable the commands and changes will show up automatically in the source file. Then, save and compile the project again. The **Configuration Wizard** is a particular feature of uVision. If you are using another compiler, you can directly modify the commands directives in the source file.
 
 ## Array Operating System
+The array operating system (AOS) is responsible about all the background work in the array, regarding communication, identification, and hardware drivers. For the time being, the AOS is not an RTOS. It is simply a collection of routines that the user execute indefinitely in the super loop. These routines are grouped within two callback functions: `checkUser()`, which is responsible about detecting and processing user input and `mesDispatch()`, which is responsible about releasing all communication messages to the user and performing some other tasks.
 
+In order to incorporate and run the AOS within your firmware, three steps have to be followed:
+
+1. Include the main header file _aos.h_.
+2. Run AOS initialization function `AOS_init()` **before** your super loop. This function configures MCU clock and other peripherals as well.
+3. Run AOS core `AOS_run()` **inside** your super loop
 
 ## Command Line Parser
 The command line parser (CLP) processes user input from a serial terminal and executes various _commands_. The _commands_ are used to adjust module and array parameters, test the module, stream in/out at specific rates, stream using DMAs, update firmware, etc. Developers can enable or disable specific commands in their firmware compilation. Please check [Compiling with Keil uVision](#compiling-with-keil-uvision ) for more details. For information about connecting to the CLP, please check the [Setup and Connection](https://github.com/OUWECAD/MOWE/wiki#setup-and-connection) wiki. Here are some quick facts about CLP:
