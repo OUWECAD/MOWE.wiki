@@ -18,7 +18,7 @@
 
 ***
 
-# Peripheral Drivers
+# AOS
 ## aos.c
 | Routine | Input | Output | Description | Scope | Status | 
 | ------- | ----- | ------ | ----------- | ----- | ------ |
