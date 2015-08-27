@@ -47,7 +47,7 @@ The array operating system (AOS) is responsible about all the background work in
 
 In order to incorporate and run the AOS within your firmware, three steps have to be followed:
 
-1. Include the main header file _aos.h_.
+1. Include the main header file _aos.h_. This file includes ST HAL library main header file too.
 2. Run AOS initialization function `AOS_init()` **before** your super loop. This function configures MCU clock and other peripherals as well.
 3. Run AOS core `AOS_run()` **inside** your super loop
 
