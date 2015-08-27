@@ -182,4 +182,23 @@
 | **comLink** | `char par[8][10]` | `int result` | command : Link multiple modules together | local | Not implemented |
 | **comUnlink** | `char* moduleRX`,`char* moduleTX` | `int result` | command : Unlink two modules from each other | local | Not implemented |
 | **comGroup** | `char par[][10]` | `int result` | command : Group multiple modules together | local | Not implemented |
+| **comRoute** | `char* sourceID`,`char* desID` | `int result` | command : Calculate the shortest route between two modules using Dijkstra's algorithm | local | Ready |
+| **comReset** | `char* moduleName` | `int result` | command : Reset a module | local | Ready |
+| **comRunBootloader** | `char* moduleName` | `int result` | command : Force the module into bootloader mode | local | Needs to work with other modules and all modules |
+| **comSetPdMode** | `char* moduleName`,`char* value` | `int result` | command : Set receiver photodiode mode for digital/analog | local | Ready |
+| **comSetLedMode** | `char* moduleName`,`char* par2`,`char* par3`,`char* par4` | `int result` | command : Set transmitter LED mode for digital/analog and binary/Ascii | local | Ready |
+| **comComFormat** | `char* value` | `int result` | command : Set commands format (short/long) | local | Ready |
+| **receiveCommand** | `void` | `void` | Receive user commands | global | Needs improvement |
+| **pushCommand** | `uint8_t port` | `void` | Push the received command in the FIFO buffer | local | Ready |
+| **parseCommand** | `void` | `int result` | Parse user commands | global | Ready |
+| **togglePrevCom** | `void` | `void` | Toggle between last five commands | local | Ready |
+| **checkModuleName** | `char* name` | `void` | Check module name or alias | local | Needs optimization |
+| **isNumeric** | `char* str` | `int result` | Check if text value is numeric (integer or float) | global | Ready |
+| **welcomeMessage** | `void` | `void` | Display a welcome message for the user | local | Ready |
+| **streamWarning** | `void` | `char result` | Display a stream warning message for the user and record user input | local | Ready |
+| **sphereWarning** | `void` | `char result` | Display a warning message for the user and record user input when streaming a sphere | local | Ready |
+| **moduleStatus** | `void` | `void` | Display a description of current module status (Ports, DMAs) | local | Ready |
+
+
+
 
