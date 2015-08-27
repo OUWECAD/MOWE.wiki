@@ -74,7 +74,7 @@ The command line parser (CLP) processes user input from a serial terminal and ex
 A detailed list of all CLP commands and their coefficients can be found [here](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
 
 ## Direct Memory Access Streams
-The AOS provides access to multiple DMA streams. They differ in properties and share the available DMA channels on the STM32F091 MCU. This section provides all needed information to manage and use these streams.
+The AOS provides access to multiple DMA streams. They differ in properties and share the available DMA channels on the STM32F091 MCU. This section provides all needed information to manage and use these streams. Note that once a DMA channel is used in one of the streams, it cannot be used for another one.
 
 Available streams include:
 - **Port to front-end and front-end to port DMA streams**: A single stream with the following properties.
