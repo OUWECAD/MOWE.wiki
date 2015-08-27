@@ -155,7 +155,31 @@
 | **QnotEmpty** | `uint16_t* Q` | `uint8_t result` | Check if Q is empty (all modules have been visited) | local | Ready |
 | **broadcast** | `uint16_t originID` | `void` | Handling broadcast requests | global | Needs improvement |
 
-
 ***
 # Command Line Parser
 ## aos_clp.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **checkUser** | `void` | `void` | Check if connected to user | global | Needs improvement |
+| **comInfo** | `void` | `int result` | command : Array information | local | Needs improvement |
+| **comStatus** | `char* moduleName` | `int result` | command : Module status | local | Ready |
+| **comHelp** | `void` | `int result` | command : Available commands | local | Ready |
+| **comName** | `char* oldName`,`char* newName` | `int result` | command : Name a module (alias) | local | Ready |
+| **comPing** | `char* moduleName` | `int result` | command : Ping a module | local | Ready |
+| **comSample** | `char* moduleName` | `int result` | command : Read one sample | local | Ready |
+| **comStream** | `char* moduleName`,`char* srcPort`,`char* dstPort` | `int result` | command : Stream between two modules or between two ports in the same module | local | Needs testing and optimization |
+| **comRead** | `char* moduleName`,`char* par2`,`char* par3`,`char* par4` | `int result` | command : Read data from receiver | local | Ready |
+| **comWrite** | `char* moduleName`,`char* par2`,`char* par3`,`char* par4` | `int result` | command : Write data to transmitter | local | Needs testing |
+| **comOnOff** | `char* moduleName`,`uint8_t state` | `int result` | command : Turn on/off a transmitter | local | Ready |
+| **comPulse** | `char* moduleName`,`char* par2` | `int result` | command : Pulse a transmitter in ms | local | Ready |
+| **comPWM** | `char* moduleName`,`char* par2`,`char* par3` | `int result` | command : Output a PWM signal on a transmitter in us | local | Ready |
+| **comStop** | `char* moduleName`,`char* par2` | `int result` | command : Stop reading/writing from/to a module | local | Needs testing and improvement |
+| **comPause** | `char* moduleName` | `int result` | command : Pause reading/writing from/to a module | local | Needs testing and improvement |
+| **comResume** | `char* moduleName` | `int result` | command : Resume reading/writing from/to a module | local | Needs testing and improvement |
+| **comFilter** | `char* par1`,`char* par2` | `int result` | command : Turn on/off the background noise filter | local | Not implemented |
+| **comSetZeroLevel** | `char* moduleName`,`char* value` | `int result` | command : Set the zeros voltage level | local | Ready |
+| **comSetOneLevel** | `char* moduleName`,`char* value` | `int result` | command : Set the ones voltage level | local | Ready |
+| **comLink** | `char par[8][10]` | `int result` | command : Link multiple modules together | local | Not implemented |
+| **comUnlink** | `char* moduleRX`,`char* moduleTX` | `int result` | command : Unlink two modules from each other | local | Not implemented |
+| **comGroup** | `char par[][10]` | `int result` | command : Group multiple modules together | local | Not implemented |
+
