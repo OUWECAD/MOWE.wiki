@@ -1,4 +1,6 @@
 # Table of Contents
+### AOS
+**[aos.c](#aosc)**  
 ### Peripheral Drivers
 **[aos_pd_adc.c](#aos_pd_adcc)**  
 **[aos_pd_dma.c](#aos_pd_dmac)**  
@@ -16,6 +18,16 @@
 
 ***
 
+# Peripheral Drivers
+## aos.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **AOS_Init** | `void` | `void` | AOS Initialization | global | Needs improvement |
+| **AOS_run** | `void` | `void` | AOS Core | global | Ready |
+| **SystemClock_Config** | `void` | `void` | System Clock Configuration | global | Ready |
+| **assert_failed** | `uint8_t* file`,`uint32_t line` | `void` | Reports the name of the source file and the source line number where the assert_param error has occurred | global | Not used|
+
+***
 # Peripheral Drivers
 ## aos_pd_adc.c
 | Routine | Input | Output | Description | Scope | Status | 
