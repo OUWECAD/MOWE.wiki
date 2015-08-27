@@ -68,33 +68,33 @@ Module mechanical dimensions can be obtained [here](https://github.com/OUWECAD/M
 ## UART Connections
 
 ### **HO01R1, HO02R0**
-| Name(TX Pin, RX Pin) | UART |
-| -------------------- | ---- |
-| **P1** (PA_2, PA_3) | USART 2 |
-| **P2** (PC_4, PC_5) | USART 3 |
-| **P3** (PC_6, PC_7) | USART 7 |
-| **P4** (PC_8, PC_9) | USART 8 |
-| **P5** (PC_10, PC_11) | USART 4 |
-| **P6** (PC_12, PD_2) | USART 5 |
+| Name(TX Pin, RX Pin) | UART | Port Label |
+| -------------------- | ---- | ---------- |
+| **P1** (PA_2, PA_3) | USART 2 | 13 |
+| **P2** (PC_4, PC_5) | USART 3 | 14 |
+| **P3** (PC_6, PC_7) | USART 7 | 15 |
+| **P4** (PC_8, PC_9) | USART 8 | 16 |
+| **P5** (PC_10, PC_11) | USART 4 | 17 |
+| **P6** (PC_12, PD_2) | USART 5 | 18 |
 
 ### **HO01R2, HO02R1**
-| Name(TX Pin, RX Pin) | UART |
-| -------------------- | ---- |
-| **P1** (PA_2, PA_3) | USART 2 |
-| **P2** (PA_4, PA_5) | USART 6 |
-| **P3** (PB_10, PB_11) | USART 3 |
-| **P4** (PB_3, PB_4) | USART 5 |
-| **P5** (PB_6, PB_7) | USART 1 |
-| **P6** (PA_0, PA_1) | USART 4 |
+| Name(TX Pin, RX Pin) | UART | Port Label |
+| -------------------- | ---- | ---------- |
+| **P1** (PA_2, PA_3) | USART 2 | 13 |
+| **P2** (PA_4, PA_5) | USART 6 | 14 |
+| **P3** (PB_10, PB_11) | USART 3 | 15 |
+| **P4** (PB_3, PB_4) | USART 5 | 16 |
+| **P5** (PB_6, PB_7) | USART 1 | 17 |
+| **P6** (PA_0, PA_1) | USART 4 | 18 |
 
 ### **PO01R0, PO02R0**
-| Name(TX Pin, RX Pin) | UART |
-| -------------------- | ---- |
-| **P1** (PC_12, PD_2) | USART 5 |
-| **P2** (PA_2, PA_3) | USART 2 |
-| **P3** (PC_4, PC_5) | USART 3 |
-| **P4** (PC_8, PC_9) | USART 8 |
-| **P5** (PC_10, PC_11) | USART 4 |
+| Name(TX Pin, RX Pin) | UART | Port Label |
+| -------------------- | ---- | ---------- |
+| **P1** (PC_12, PD_2) | USART 5 | 11 |
+| **P2** (PA_2, PA_3) | USART 2 | 12 |
+| **P3** (PC_4, PC_5) | USART 3 | 13 |
+| **P4** (PC_8, PC_9) | USART 8 | 14 |
+| **P5** (PC_10, PC_11) | USART 4 | 15 |
 
 ## Useful Datasheets
 **MCU**
