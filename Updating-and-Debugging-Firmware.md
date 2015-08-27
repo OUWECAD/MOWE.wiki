@@ -22,12 +22,12 @@ This method utilizes ST factory-installed bootloader and permits updating MCU fi
 
 | Module | Firmware bootloader-update port | 
 | ------ | ------ |
-| HO01R1 | 
-| HO01R2 | 
-| HO02R0 | 
-| HO02R1 | 
-| PO01R0 | 
-| PO02R0 | 
+| **HO01R1** | P1 |
+| **HO01R2** | P1, P5 |
+| **HO02R0** | P1 |
+| **HO02R1** | P1, P5 |
+| **PO01R0** | P2 |
+| **PO02R0** | P2 |
 
 ***
 ## Debugging Firmware with uVision
