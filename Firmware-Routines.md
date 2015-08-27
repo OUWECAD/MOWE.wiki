@@ -144,10 +144,10 @@
 | **sendPacket** | `uint8_t port`,`const char* text` | `void` | Sending text via an array port (a single packet of 10 bytes) | global | Ready |
 | **send** | `uint8_t port`, `const char* text` | `void` | Sending text via an array port (any size) | global | Ready |
 | **readPort** | `uint8_t port`,`uint16_t size` | `void` | Read one of the array ports | global | Ready |
-| **getUart** | `uint8_t port' | `UART_HandleTypeDef* huart` | Get the UART for a given port | global | Ready |
+| **getUart** | `uint8_t port` | `UART_HandleTypeDef* huart` | Get the UART for a given port | global | Ready |
 | **getPort** | `UART_HandleTypeDef *huart` | `UART_HandleTypeDef* huart` | Get the port for a given UART | global | Ready |
 | **mesSend** | `uint16_t src`,`uint16_t dst` | `void` | Sending a message to another module | global | Ready |
-| **mesDispatch** | `void' | `void` | Dispatch pending messages | global | Ready |
+| **mesDispatch** | `void` | `void` | Dispatch pending messages | global | Ready |
 | **parseMessage** | `uint8_t port` | `void` | Parse messages from other modules | global | Needs optimization |
 | **pushMessage** | `uint8_t n_args`,`...` | `void` | Push a message inside the dispatch message stack | global | Ready |
 | **findRoute** | `uint16_t sourceID`,`uint16_t desID` | `uint8_t outPort` | Find the shortest route to a module using Dijkstra's algorithm | Ready |
