@@ -141,19 +141,19 @@
 ## aos_iac_routing.c
 | Routine | Input | Output | Description | Scope | Status | 
 | ------- | ----- | ------ | ----------- | ----- | ------ |
-| **sendPacket** | `uint8_t port', 'const char* text` | `void` | Sending text via an array port (a single packet of 10 bytes) | global | Ready |
-| **send** | `uint8_t port', 'const char* text` | `void` | Sending text via an array port (any size) | global | Ready |
-| **readPort** | `uint8_t port', 'uint16_t size` | `void` | Read one of the array ports | global | Ready |
+| **sendPacket** | `uint8_t port`,`const char* text` | `void` | Sending text via an array port (a single packet of 10 bytes) | global | Ready |
+| **send** | `uint8_t port`, `const char* text` | `void` | Sending text via an array port (any size) | global | Ready |
+| **readPort** | `uint8_t port`,`uint16_t size` | `void` | Read one of the array ports | global | Ready |
 | **getUart** | `uint8_t port' | `UART_HandleTypeDef* huart` | Get the UART for a given port | global | Ready |
-| **getPort** | `UART_HandleTypeDef *huart' | `UART_HandleTypeDef* huart` | Get the port for a given UART | global | Ready |
-| **mesSend** | `uint16_t src','uint16_t dst' | `void` | Sending a message to another module | global | Ready |
+| **getPort** | `UART_HandleTypeDef *huart` | `UART_HandleTypeDef* huart` | Get the port for a given UART | global | Ready |
+| **mesSend** | `uint16_t src`,`uint16_t dst` | `void` | Sending a message to another module | global | Ready |
 | **mesDispatch** | `void' | `void` | Dispatch pending messages | global | Ready |
-| **parseMessage** | `uint8_t port' | `void` | Parse messages from other modules | global | Needs optimization |
-| **pushMessage** | `uint8_t n_args',`...` | `void` | Push a message inside the dispatch message stack | global | Ready |
-| **findRoute** | `uint16_t sourceID','uint16_t desID' | `uint8_t outPort` | Find the shortest route to a module using Dijkstra's algorithm | Ready |
-| **minArr** | `uint16_t* arr','uint16_t* Q' | `uint16_t ID` | Find the index of the minimum module in dist that is still unvisited | local | Ready |
-| **QnotEmpty** | 'uint16_t* Q' | `uint8_t result` | Check if Q is empty (all modules have been visited) | local | Ready |
-| **broadcast** | 'uint16_t originID' | `void` | Handling broadcast requests | global | Needs improvement |
+| **parseMessage** | `uint8_t port` | `void` | Parse messages from other modules | global | Needs optimization |
+| **pushMessage** | `uint8_t n_args`,`...` | `void` | Push a message inside the dispatch message stack | global | Ready |
+| **findRoute** | `uint16_t sourceID`,`uint16_t desID` | `uint8_t outPort` | Find the shortest route to a module using Dijkstra's algorithm | Ready |
+| **minArr** | `uint16_t* arr`,`uint16_t* Q` | `uint16_t ID` | Find the index of the minimum module in dist that is still unvisited | local | Ready |
+| **QnotEmpty** | `uint16_t* Q` | `uint8_t result` | Check if Q is empty (all modules have been visited) | local | Ready |
+| **broadcast** | `uint16_t originID` | `void` | Handling broadcast requests | global | Needs improvement |
 
 
 ***
