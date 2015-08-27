@@ -60,10 +60,38 @@
 | **startDMAport** | `uint8_t port`,`uint8_t size` | `void` | Start a DMA stream on one of the module ports | global | Ready |
 
 ## aos_pd_gpio.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **MX_GPIO_Init** | `void` | `void` | GPIO init and enable GPIO clock | global | Ready |
+| **IND_LED_Init** | `void` | `void` | Configure indicator LED | local | Ready |
+| **IND_LED_Init** | `void` | `void` | Configure front-end LED | local | Ready |
 
 ## aos_pd_usart.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **MX_UART_Init** | `void` | `void` | USARTs init | global | Ready |
+| **MX_USART1_UART_Init** | `void` | `void` | USART1 init | global | Ready |
+| **MX_USART2_UART_Init** | `void` | `void` | USART2 init | global | Ready |
+| **MX_USART3_UART_Init** | `void` | `void` | USART3 init | global | Ready |
+| **MX_USART4_UART_Init** | `void` | `void` | USART4 init | global | Ready |
+| **MX_USART5_UART_Init** | `void` | `void` | USART5 init | global | Ready |
+| **MX_USART6_UART_Init** | `void` | `void` | USART6 init | global | Ready |
+| **MX_USART7_UART_Init** | `void` | `void` | USART7 init | global | Ready |
+| **MX_USART8_UART_Init** | `void` | `void` | USART8 init | global | Ready |
+| **HAL_UART_MspInit** | `UART_HandleTypeDef* huart` | `void` | Configure USARTs GPIO, NVIC and clock | global | Ready |
 
 ## aos_pd_tim.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **MX_TIM3_Init** | `void` | `void` | TIM3 init function - Front-end LED PWM 16-bit | global | Ready |
+| **MX_TIM2_Init** | `void` | `void` | TIM2 init function - Periodic event timebase 32-bit | global | Ready |
+| **MX_TIM7_Init** | `void` | `void` | TIM7 init function - 1 usec timebase 16-bit | global | Ready |
+| **HAL_TIM_Base_MspInit** | `TIM_HandleTypeDef* htim_base` | `void` | Configure Timers GPIO, NVIC and clock | global | Ready |
+| **HAL_TIM_PWM_MspInit** | `TIM_HandleTypeDef* htim_pwm` | `void` | Configure Timers PWM GPIO, NVIC and clock | global | Ready |
+| **HAL_TIM_Base_MspDeInit** | `TIM_HandleTypeDef* htim_base` | `void` | Deinit Timers GPIO, NVIC and clock | global | Ready |
+| **HAL_TIM_PWM_MspDeInit** | `TIM_HandleTypeDef* htim_pwm` | `void` | Deinit Timers PWM GPIO, NVIC and clock | global | Ready |
+| **startMicroDelay** | `uint16_t Delay` | `void` | Load and start micro-second delay counter | global | Ready |
+| **startPerEvent** | `uint32_t rateFactor` | `void` | Load and start periodic event counter | global | Ready |
 
 ## aos_pd_stm32f0xx_it.c
 
