@@ -74,3 +74,36 @@ The command line parser (CLP) processes user input from a serial terminal and ex
 A detailed list of all CLP commands and their coefficients can be found [here](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
 
 ## Direct Memory Access Streams
+The AOS provides access to multiple DMA streams. They differ in properties and share the available DMA channels on the STM32F091 MCU. This section provides all needed information to manage and use these streams.
+
+Available streams include:
+- **Port to front-end and front-end to port DMA streams**: A single stream with the following properties.
+
+| Stream | DMA Channel | Trigger (baudrate) | Direction | Data Alignment (MEM,PER) | Mode | ISR |
+| ------ | ----------- | ------- | --------- | ------------------------ | ---- | --- |
+| TX | DMA2_Channel2 | UART RX (921600) | PER > MEM | Byte, Byte | Circular | Yes |
+| RX | DMA2_Channel1 | UART TX (921600) | MEM > PER | Byte, Byte | Circular | No |
+
+- **Memory to front-end and front-end to memory DMA streams**: Not implemented.
+
+- **Port to memory DMA streams**: Six streams with the following properties. Each stream can transfer a specific amount of bytes to a specific memory address.
+
+| Stream | DMA Channel | Trigger (baudrate) | Direction | Data Alignment (MEM,PER) | Mode | ISR |
+| ------ | ----------- | ------- | --------- | ------------------------ | ---- | --- |
+| 1 | DMA1_Channel1 | UART RX (115200) | PER > MEM | Byte, Byte | Circular | Yes |
+| 2 | DMA1_Channel3 | UART RX (115200) | PER > MEM | Byte, Byte | Circular | Yes |
+| 3 | DMA1_Channel5 | UART RX (115200) | PER > MEM | Byte, Byte | Circular | Yes |
+| 4 | DMA1_Channel6 | UART RX (115200) | PER > MEM | Byte, Byte | Circular | Yes |
+| 5 | DMA2_Channel2 | UART RX (115200) | PER > MEM | Byte, Byte | Circular | Yes |
+| 6 | DMA2_Channel3 | UART RX (115200) | PER > MEM | Byte, Byte | Circular | Yes |
+
+- **Port to port DMA streams**: Six streams with the following properties.
+
+| Stream | DMA Channel | Trigger (baudrate source/destination) | Direction | Data Alignment (MEM,PER) | Mode | ISR |
+| ------ | ----------- | ------- | --------- | ------------------------ | ---- | --- |
+| 1 | DMA1_Channel1 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
+| 2 | DMA1_Channel3 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
+| 3 | DMA1_Channel5 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
+| 4 | DMA1_Channel6 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
+| 5 | DMA2_Channel2 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
+| 6 | DMA2_Channel3 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
