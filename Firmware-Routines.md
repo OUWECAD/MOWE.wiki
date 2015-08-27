@@ -113,8 +113,28 @@
 ***
 # Module Drivers
 ## aos_md_dbase.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **getID** | `char* alias` | `uint16_t ID` | Retrieve module ID from its alias | global | Ready |
+| **checkMyName** | `void` | `void` | Check my own Name and ID | global | Ready |
+| **checkNumOfReceivers** | `void` | `void` | Check number of receivers in the array | global | Ready |
 
 ## aos_md_fe.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **samplePD** | `void` | `uint16_t value` | Read one sample from the photo diode | global | Ready |
+| **pingOK** | `uint16_t originID` | `void` | This module was pinged | global | Ready |
+| **pingAllDisp** | `void` | `void` | Display ping results from all receiver modules | global | Ready |
+| **samOK** | `uint16_t originID` | `void` | This module was sampled | global | Ready |
+| **sampleAllDisp** | `void` | `void` | Display collected samples from all receiver modules | global | Ready |
+| **readOK** | `uint16_t originID`,`uint8_t led` | `void` | This module was read | global | Ready |
+| **readAllDisp** | `void` | `void` | Display read values from all receiver modules | global | Ready |
+| **startPWM_FE** | `uint16_t period','uint16_t width` | `void` | Load and start FE PWM | global | Ready |
+| **stream** | `void` | `void` | Stream front-end data in/out the module for read/write commands | global | Needs testing & optimization |
+| **streamToFE** | `uint8_t port` | `void` | Local stream from port to front-end | global | Ready |
+| **writeToFE** | `uint8_t port` | `void` | Local write from port to front-end | global | Ready |
+| **stream_FE_Port** | `uint8_t src` | `uint8_t result` | FE-to-Port/Port-to-FE streaming | global | Needs testing & optimization |
+| **stream_Port_Port** | `uint8_t src`,`uint8_t dst` | `uint8_t result` | Port-to-Port streaming | global | Ready |
 
 ***
 # Inter-array Communication
