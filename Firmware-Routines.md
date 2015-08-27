@@ -94,6 +94,21 @@
 | **startPerEvent** | `uint32_t rateFactor` | `void` | Load and start periodic event counter | global | Ready |
 
 ## aos_pd_stm32f0xx_it.c
+| Routine | Input | Output | Description | Scope | Status | 
+| ------- | ----- | ------ | ----------- | ----- | ------ |
+| **HAL_MspInit** | `void` | `void` | Initializes the Global MSP | global | Ready |
+| **SysTick_Handler** | `void` | `void` | This function handles System tick timer | global | Ready |
+| **nblkTimoutRoutine** | `void` | `void` | Non-blocking timeout processing | local | Ready |
+| **DMA1_Ch1_IRQHandler** | `void` | `void` | This function handles DMA1 channel 1 interrupt | global | Ready |
+| **DMA1_Ch2_3_DMA2_Ch1_2_IRQHandler** | `void` | `void` | This function handles DMA1 channel 2 to 3 and DMA2 channel 1 to 2 interrupts | global | Ready |
+| **DMA1_Ch4_7_DMA2_Ch3_5_IRQHandler** | `void` | `void` | This function handles DMA1 channel 4 to 7 and DMA2 channel 3 to 5 interrupts | global | Ready |
+| **TIM7_IRQHandler** | `void` | `void` | This function handles TIM7 global interrupt. (1 usec timebase) | global | Ready |
+| **TIM2_IRQHandler** | `void` | `void` | This function handles TIM2 global interrupt. (periodic event timebase) | global | Ready |
+| **TIM3_IRQHandler** | `void` | `void` | This function handles TIM3 global interrupt. (Front-end LED PWM) | Ready |
+| **USART1_IRQHandler** | `void` | `void` | This function handles USART1 global interrupt (combined with EXTI line 25 interrupt) | global | Ready |
+| **USART2_IRQHandler** | `void` | `void` | This function handles USART2 global interrupt (combined with EXTI line 26 interrupt) | global | Ready |
+| **USART3_8_IRQHandler** | `void` | `void` | This function handles USART3 to USART8 global interrupts (combined with EXTI line 28 interrupt) | global | Ready |
+| **HAL_UART_RxCpltCallback** | `UART_HandleTypeDef *huart` | `void` | Rx Transfer completed callback | global | Ready |
 
 ***
 # Module Drivers
