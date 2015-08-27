@@ -22,7 +22,7 @@
 ## aos.c
 | Routine | Input | Output | Description | Scope | Status | 
 | ------- | ----- | ------ | ----------- | ----- | ------ |
-| **AOS_Init** | `void` | `void` | AOS Initialization | global | Needs improvement |
+| **AOS_init** | `void` | `void` | AOS Initialization | global | Needs improvement |
 | **AOS_run** | `void` | `void` | AOS Core | global | Ready |
 | **SystemClock_Config** | `void` | `void` | System Clock Configuration | global | Ready |
 | **assert_failed** | `uint8_t* file`,`uint32_t line` | `void` | Reports the name of the source file and the source line number where the assert_param error has occurred | global | Not used|
