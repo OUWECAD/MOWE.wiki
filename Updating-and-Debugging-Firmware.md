@@ -20,14 +20,22 @@ This method utilizes ST factory-installed bootloader and permits updating MCU fi
 
 **Note**: Only **USART1 ** and **USART2** can be used to update the firmware via ST factory-installed bootloader. The following table lists ports available for firmware bootloader-update in current modules
 
-| Module | Firmware bootloader-update port | 
-| ------ | ------ |
-| **HO01R1** | P1 |
-| **HO01R2** | P1, P5 |
-| **HO02R0** | P1 |
-| **HO02R1** | P1, P5 |
-| **PO01R0** | P2 |
-| **PO02R0** | P2 |
+| Module | Firmware bootloader-update port | Port Label |
+| ------ | ------ | ------ |
+| **HO01R1** | P1 | 13 |
+| **HO01R2** | P1, P5 | 13, 17 |
+| **HO02R0** | P1 | 13 |
+| **HO02R1** | P1, P5 | 13, 17 |
+| **PO01R0** | P2 | 12 |
+| **PO02R0** | P2 | 12 |
+
+You have to put the MCU in bootloader mode in order to connect with it. The bootloader mode can be activated in either three ways:
+- Apply +3.3V to the boot pin **B** and reset the MCU. You can use a female-male ribbon jumper wire to get +3.3V from module power pins and apply it to the boot pin then cycle MCU power and remove the +3.3V afterwards.
+![Boot Pin](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/firm_boot.png)
+- Use the firmware update commands `update`
+- When modules arrive from factory, they will be already in bootloader mode. This happens also when modules have no firmware installed.
+
+After you put the MCU in bootloader mode, you can use the [ST Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/PF257525) utility to connect with the MCU and update the firmware. Note that if you enter bootloader mode via the `update` command, you have to close the serial port in your terminal software before being able to connect using the ST Flash Loader tool. Leave settings in the tool unmodified (57600 baudrate, even parity) and activate _Jump to user program_ option in the _Download to device_ section in the last page.
 
 ***
 ## Debugging Firmware with uVision
