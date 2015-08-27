@@ -16,9 +16,9 @@ The modules have their SWD pins available as SMD pads on the top surface for eas
 ![SWD Pins](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/firm_swd.png)
 
 ### ST Bootloader - Single Module
-This method utilizes ST factory-installed bootloader and permits updating MCU firmware via serial UART ports. Debugging cannot be performed here. All you need is a serial terminal software (e.g., [RealTerm](http://realterm.sourceforge.net/)) and a connection to a specific module port.
+This method utilizes ST factory-installed bootloader and permits updating MCU firmware via serial UART ports. Debugging cannot be performed here. All you need is a serial terminal software (e.g., [RealTerm](http://realterm.sourceforge.net/)) and a connection to a specific module port. _Do not forget to connect the GND pin to you PC in case you have a separate power supply_.
 
-**Note**: Only **USART1 ** and **USART2** can be used to update the firmware via ST factory-installed bootloader. The following table lists ports available for firmware bootloader-update in current modules
+**Note**: Only **USART1** and **USART2** can be used to update the firmware via ST factory-installed bootloader. The following table lists ports available for firmware bootloader-update in current modules.
 
 | Module | Firmware bootloader-update port | Port Label |
 | ------ | ------ | ------ |
