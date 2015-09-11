@@ -35,7 +35,7 @@ You have to put the MCU in bootloader mode in order to connect with it. The boot
 - Use the firmware update commands `update`
 - When modules arrive from factory, they will be already in bootloader mode. This happens also when modules have no firmware installed.
 
-After you put the MCU in bootloader mode, you can use the [ST Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/PF257525) utility to connect with the MCU and update the firmware. Note that if you enter bootloader mode via the `update` command, you have to close the serial port in your terminal software before being able to connect using the ST Flash Loader tool. Leave settings in the tool unmodified (57600 baudrate, even parity) and activate _Jump to user program_ option in the _Download to device_ section in the last page.
+After you put the MCU in bootloader mode, you can use the [ST Flash Loader Demonstrator](http://www.st.com/web/en/catalog/tools/PF257525) utility to connect with the MCU and update the firmware. Note that if you enter bootloader mode via the `update` command, you have to close the serial port in your terminal software before being able to connect using the ST Flash Loader tool. Leave settings in the tool unmodified (57600 baudrate, even parity) and activate _Jump to user program_ option in the _Download to device_ section in the last page. Choose the appropriate compiled _.hex_ file for your module. Note that in order to generate _.hex_ files in uVision, you have to enable the option _Create HEX File_ from the _Output_ tab in the _Target Options_.
 
 ***
 ## Debugging Firmware with uVision
