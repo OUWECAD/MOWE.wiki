@@ -58,4 +58,5 @@ MOWE Firmware wiki can be found [here](https://github.com/OUWECAD/MOWE/wiki/MOWE
 - **[MOWE Automatic Topology Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) (ATG)**
 
 ## MOWE Projects
-- Spherical omnidirectional receiver terminal (hexagons only)
+- Testing maximum inter-array speed using DMA streams. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Testing-Inter-Array-Streaming-Speed))
+- Omnidirectional optical probe for ambient noise measurement.
