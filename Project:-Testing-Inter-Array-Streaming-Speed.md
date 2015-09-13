@@ -14,36 +14,46 @@ The module connected to PC is `#001` and the rest are numbered counter-clockwise
 
 ## Results
    
-(USART oversampling by 16)                                                                                                                                                                                                                                         
-First test:                                                                                                                                                    
-10 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **921600**.                                                                                            
-BER = 0.000%. Datarate = **701754.375 bps**.                                                                                                                                                                                          
-Second test:                                                                                                                                                  
+(USART oversampling by 16)
+
+_First test_:                                                                                                                                                    
+10 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **921600**.    
+BER = **0.000%**. Datarate = **701754.375 bps**.
+
+_Second test_:                                                                                                                                                  
 100 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **921600**.                                                                                          
-BER = 0.000%. Datarate = **675675.688 bps**.                                                                                                                                                                              
-Third test:                                                                                                                                                   1000 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **921600**.                                                                                      BER = 0.000%. Datarate = **677736.375 bps**.                                                                                                                                                                                        
-==============================================================================
-(USART oversampling by 16)                                                                          
-First test:
-10 random bytes. MCU SYSCLK = 48000000 Hz. USART Baudrate = 3000000.                                                                                           
-BER = 0.000%. Datarate = 2000000.000 bps.
-Second test:                                                                                                                                                 
-100 random bytes. MCU SYSCLK = 48000000 Hz. USART Baudrate = 3000000.                                                                                          
-BER = 0.000%. Datarate = 2133333.250 bps.
-Third test:                                                                                                                                                   
-1000 random bytes. MCU SYSCLK = 48000000 Hz. USART Baudrate = 3000000.                                                                                        
-BER = 0.000%. Datarate = 2192381.500 bps.                                                                                                                                                                                                    
-=================================================================================                                                   
-(USART oversampling by 8)                                                                               
-First test:
-10 random bytes. MCU SYSCLK = 48000000 Hz. USART Baudrate = 6000000.                                                                                           
-BER = 0.000%. Datarate = 2758620.750 bps.                                                                                                                                                                                           
-Second test:
-100 random bytes. MCU SYSCLK = 48000000 Hz. USART Baudrate = 6000000.                                                                                         
-BER = 0.000%. Datarate = 3162055.250 bps.                                                                                                                                                                                           
-Third test:
-1000 random bytes. MCU SYSCLK = 48000000 Hz. USART Baudrate = 6000000.                                                                                        
-BER = 0.000%. Datarate = 3294893.000 bps.                                                                                                                                                                                                      
-================================================================================  
-                                                 
+BER = **0.000%**. Datarate = **675675.688 bps**.
+
+_Third test_:                 
+1000 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **921600**.                   
+BER = **0.000%**. Datarate = **677736.375 bps**.                                                                                                                                                                                      
+***
+(USART oversampling by 16)   
+                                                                       
+_First test_:  
+10 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **3000000**.                                                                                           
+BER = **0.000%**. Datarate = **2000000.000 bps**.
+
+_Second test_:                                                                                                                                                 
+100 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **3000000**.                                                                                          
+BER = **0.000%**. Datarate = **2133333.250 bps**.
+
+_Third test_:                                                                                                                                                   
+1000 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **3000000**.                                                                                        
+BER = **0.000%**. Datarate = **2192381.500 bps**.                                                                                                                                                                                                    
+***                                                  
+(USART oversampling by 8)  
+                                                                             
+_First test_:            
+10 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **6000000**.                                                                                           
+BER = **0.000%**. Datarate = **2758620.750 bps**. 
+                                                                                                                                                                                          
+_Second test_:            
+100 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **6000000**.                                                                                         
+BER = **0.000%**. Datarate = **3162055.250 bps**.     
+                                                                                                                                                                                      
+_Third test_:           
+1000 random bytes. MCU SYSCLK = **48000000 Hz**. USART Baudrate = **6000000**.                                                                                        
+BER = **0.000%**. Datarate = **3294893.000 bps**.                                                                                                                                                                                                  
+***                                                 
 ## How to run?
