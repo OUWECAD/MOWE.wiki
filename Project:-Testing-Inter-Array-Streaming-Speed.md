@@ -57,3 +57,23 @@ _Third test_:
 BER = **0.000%**. Datarate = **3294893.000 bps**.                                                                                                                                                                                                  
 ***                                                 
 ## How to run?
+1- Add source file _speedTest.c_ to your MOWE project.
+
+2- Add the directive `#include "speedTest.h"` to the _aos.h_ file in the Include Directives, APPs section.
+
+3- Add the following code to user initialization section in the source file _main.c_ to setup and run the tests:
+
+    #ifdef _speedTest
+            speedTestSetup();
+        #if _module	== 1
+            startSpeedTest();
+        #endif
+    #endif
+
+4- Add the following code at the end of function `DMA1_Ch4_7_DMA2_Ch3_5_IRQHandler` in the source file _aos_pd_stm32f0xx_it.c_ to stop the timer used to calculate datarates:
+
+    #ifdef _speedTest
+        HAL_TIM_Base_Stop(&htim7);
+    #endif	
+
+5- Recompile firmware for modules 1 to 5.	
