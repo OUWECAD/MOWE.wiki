@@ -70,7 +70,7 @@ BER = **0.000%**. Datarate = **3294893.000 bps**.
         #endif
     #endif
 
-4- Add the following code at the end of ISR service routine `DMA1_Ch4_7_DMA2_Ch3_5_IRQHandler` in the source file _aos_pd_stm32f0xx_it.c_ to stop the timer used to calculate datarates:
+4- Add the following code at the end of interrupt service routine (ISR) `DMA1_Ch4_7_DMA2_Ch3_5_IRQHandler` in the source file _aos_pd_stm32f0xx_it.c_ to stop the timer used to calculate datarates:
 
     #ifdef _speedTest
         HAL_TIM_Base_Stop(&htim7);
