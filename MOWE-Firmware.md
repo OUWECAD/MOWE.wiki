@@ -51,6 +51,15 @@ In order to incorporate and run the AOS within your firmware, three steps have t
 2. Run AOS initialization function `AOS_init()` **before** your super loop. This function configures MCU clock and other peripherals as well.
 3. Run AOS core `AOS_run()` **inside** your super loop
 
+THe following table lists some numbers and measurements about firmware performance.
+
+| Parameter | Value | Conditions |
+| --------- | ----- | ---------- |
+| Maximum DMA streaming speed | 3 Mbps |  MCU SYSCLK = 48000000 Hz, USART Baudrate = 6000000, USART oversampling by 8 |
+| Maximum sampling speed using `read` command | 1000 sample/second | USART Baudrate = 115200 |
+|  | 2000 sample/second | USART Baudrate = 921600 |
+|  | 3000 sample/second | USART Baudrate = 2000000 |
+
 ## Command Line Parser
 The command line parser (CLP) processes user input from a serial terminal and executes various _commands_. The _commands_ are used to adjust module and array parameters, test the module, stream in/out at specific rates, stream using DMAs, update firmware, etc. Developers can enable or disable specific commands in their firmware compilation. Please check [Compiling with Keil uVision](#compiling-with-keil-uvision ) for more details. For information about connecting to the CLP, please check the [Setup and Connection](https://github.com/OUWECAD/MOWE/wiki#setup-and-connection) wiki. Here are some quick facts about CLP:
 
