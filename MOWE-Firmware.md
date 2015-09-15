@@ -51,7 +51,7 @@ In order to incorporate and run the AOS within your firmware, three steps have t
 2. Run AOS initialization function `AOS_init()` **before** your super loop. This function configures MCU clock and other peripherals as well.
 3. Run AOS core `AOS_run()` **inside** your super loop
 
-THe following table lists some numbers and measurements about firmware performance.
+The following table lists some numbers and measurements about firmware performance.
 
 | Parameter | Value | Conditions |
 | --------- | ----- | ---------- |
