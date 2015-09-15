@@ -59,6 +59,7 @@ THe following table lists some numbers and measurements about firmware performan
 | Maximum sampling speed using `read` command | 1000 sample/second | USART Baudrate = 115200 |
 |  | 2000 sample/second | USART Baudrate = 921600 |
 |  | 3000 sample/second | USART Baudrate = 2000000 |
+| `AOS_run()` minimum execution time | 6.66 uSec (~150 KHz) | No executed commands |
 
 ## Command Line Parser
 The command line parser (CLP) processes user input from a serial terminal and executes various _commands_. The _commands_ are used to adjust module and array parameters, test the module, stream in/out at specific rates, stream using DMAs, update firmware, etc. Developers can enable or disable specific commands in their firmware compilation. Please check [Compiling with Keil uVision](#compiling-with-keil-uvision ) for more details. For information about connecting to the CLP, please check the [Setup and Connection](https://github.com/OUWECAD/MOWE/wiki#setup-and-connection) wiki. Here are some quick facts about CLP:
