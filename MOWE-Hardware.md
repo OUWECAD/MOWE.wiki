@@ -61,7 +61,7 @@ Module weight and cost are not to be taken precisely rather as rough estimates t
 | **Module shape** | hexagon | hexagon | hexagon | hexagon | pentagon | pentagon |  
 | **Module thickness** | 3.2mm | 3.2mm | 3.2mm | 3.2mm | 3.2mm | 3.2mm |
 | **Module weight** | 2g | 1g | 2g | 1g | 2g | 2g |
-| **Module cost** | $4 | $4 | $4 | $4 | $4 | $4 |
+| **Module cost** | $4-$6 | $4-$6 | $4-$6 | $4-$6 | $4-$6 | $4-$6 |
 
 Module mechanical dimensions can be obtained [here](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/MOWE%20Modules%20Mechanical%20Specifications.PDF).
 
