@@ -7,9 +7,10 @@
 
 ## Receiver Power-Distance Characterization
 A laser source with 850 nm wavelength was used in the following experiments.
-**PT: VEMT3700, RL = 620 Ohm**
-**Distance = 7.5"**
+- PT: VEMT3700, RL = 620 Ohm
+-- Distance = 7.5"
+
 ![Distance-VEMT3700-620Ohm-D7.5](https://github.com/OUWECAD/MOWE/blob/gh-pages/images/Distance-VEMT3700-620Ohm-D7.5.PNG)
 
-**PT: VEMT3700F, RL = 620 Ohm**
+- PT: VEMT3700F, RL = 620 Ohm
 
