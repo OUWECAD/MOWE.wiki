@@ -11,7 +11,7 @@ A laser source with 850 nm wavelength was used in the following experiments.
 
   - Distance = 7.5"
 
-![Distance-VEMT3700-620Ohm-D7.5](https://github.com/OUWECAD/MOWE/blob/gh-pages/images/Distance-VEMT3700-620Ohm-D7.5.PNG)
+![Distance-VEMT3700-620Ohm-D7.5](https://github.com/OUWECAD/MOWE/blob/master/Documentation/images/Distance-VEMT3700-620Ohm-D7.5.png)
 
   - Distance = 25"
 
