@@ -41,6 +41,8 @@ Top-Bottom 3D representation of MOWE modules. (Open image in a new tab for 1:1 s
 | **PD wavelength** | 850nm, 940nm | 850nm, 940nm | N/A | N/A | 850nm, 940nm | N/A |
 | **PD angle of half sensitivity** | ±60° | ±60° | N/A | N/A | ±60° | N/A |
 
+Detailed MOWE optical characterization experiments have been conducted at The University of Tulsa. Experiment results and graphs can be accessed [here].
+
 ## Electrical Specifications
 This table provides some useful electrical characteristics for current MOWE modules. The streaming speed is achieved by direct memory access (DMA) and depends on the configured MCU clock frequency and USART baudrate. Probably, higher streaming speeds up to 2 or 4 Mbps can be achieved. The power consumption measurement is for the module active state and varies depending on whether the transmitter LEDs are on or off. Configuring the module to sleep or enter low power modes greatly reduces average and total power consumption.
 
