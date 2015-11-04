@@ -1,0 +1,1 @@
+Optical characterization experiments have been conducted at The University of Tulsa Optics Lab. Experimental results and graphs are detailed here.
