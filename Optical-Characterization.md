@@ -1,1 +1,15 @@
-Optical characterization experiments have been conducted at The University of Tulsa Optics Lab. Experimental results and graphs are detailed here.
+### Optical characterization experiments have been conducted at The University of Tulsa Optics Lab. Experimental results and graphs are detailed here.
+
+##Table of Contents
+**[Receiver Power-Distance Characterization](#receiver-power-distance-characterization)**  
+
+***
+
+## Receiver Power-Distance Characterization
+A laser source with 850 nm wavelength was used in the following experiments.
+**PT: VEMT3700, RL = 620 Ohm**
+**Distance = 7.5"**
+![Distance-VEMT3700-620Ohm-D7.5](https://github.com/OUWECAD/MOWE/blob/gh-pages/images/Distance-VEMT3700-620Ohm-D7.5.PNG)
+
+**PT: VEMT3700F, RL = 620 Ohm**
+
