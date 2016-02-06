@@ -10,7 +10,7 @@ The 37-module flat hexagonal array shown below was constructed as an example of 
 
 Serial port baudrate should be set to 3000000.
 
-![37_flat1](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/1.jpgg)
+![37_flat1](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/1.jpg)
 ![37_flat2](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/2.jpg)
 ![37_flat3](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/3.jpg)
 ![37_flat4](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/4.jpg)
