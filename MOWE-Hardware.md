@@ -36,7 +36,7 @@ MOWE hardware consists currently of the following modules:
 Top-Bottom 3D representation of MOWE modules. (Open image in a new tab for 1:1 scale.)
 
 ## Optical Specifications
-| Module | HO01R1 | HO01R2 | HO02R0 | HO02R1 | PO01R0 | PO02R0 |
+| Module | HO01R1/HO01R3 | HO01R2 | HO02R0/HO02R2 | HO02R1 | PO01R0 | PO02R0 |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | **LED wavelength** | N/A | N/A | 850nm | 850nm | N/A | 850nm |  
 | **LED angle of half sensitivity** | N/A | N/A | ±10° | ±10° | N/A | ±10° |
