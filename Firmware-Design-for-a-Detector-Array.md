@@ -6,3 +6,13 @@ The following guide highlights required steps to develop firmware for a detector
 These are the recommended steps to create a new detector array design easily:
 
 1. Design the array electrical backbone as shown in the example designs. The max array depth should be kept as low as possible by devising more parallel routes. Also, care should be taken in order to balance the delay of different routes as much as possible and to arrange the modules so that no unuseful bytes are transferred.
+
+2.Copy existing firmware to a new folder and rename the project name and other related files in the MDK-ARM folder.
+
+3. Design a topology file.
+
+4. Modify the following streaming definitions in `aos.h`:
+  - Array size.
+  - Module inport: The port receiving synchronization codes in the upload process.
+
+5.
