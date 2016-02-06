@@ -15,10 +15,12 @@ These are the recommended steps to create a new detector array design easily:
   - Array size.
   - Module inport: The port receiving synchronization codes in the upload process.
 
-5. Modify the data array `dataBuffer` in `main.c`:`FrontEndTask` function.
+5. Modify the data array `dataBuffer` in `main.c` (variables section).
 
-6. Modify master upload (sync) section in `main.c`.
+6. Modify master upload (sync) section in `main.c`:`FrontEndTask` function.
 
-7. Adjust synchronization delays for master and slaves in `main.c`.
+7. Adjust synchronization delays for master (`main.c`:`FrontEndTask`) and slaves (`main.c`:`SampleAndForward`).
 
-8. 
+8. Modify Uplink DMAs and port status in for master and slaves in `main.c`:`StreamSetup`.
+
+9.
