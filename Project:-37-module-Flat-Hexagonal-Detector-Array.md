@@ -21,14 +21,16 @@ The array _electrical backbone_ (built out of DMA streams) is shown in below. Mo
 ![37_flat_DMA](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/routes_37_flat.PNG)
 
 ## Results
-The Matlab file `37_flat.m` is used to read captured data offline and plot graphs and record videos. The intensity values can be equalized to compensate for sensitivity variations between modules or can be left as is. Also, if some modules have different load resistors, this can be corrected in the Matlab file as is the case with module 1. Below are some video recordings of various demonstrations.
+The Matlab file `37_flat.m` is used to read captured data offline and plot graphs and record videos. The intensity values can be equalized to compensate for sensitivity variations between modules or can be left as is. Also, if some modules have different load resistors, this can be corrected in the Matlab file as is the case with module 1. The folder `Animations` contains video recordings of the following demonstrations:
 
-* A passive object crossing the array (unequalized modules)
+* `37_flat_pas_uneq.mp4`: A passive object crossing the array (unequalized modules).
 
-* A passive object crossing the array (equalized version)
+* `37_flat_pas_eq.mp4`: A passive object crossing the array (equalized version).
 
-* Tracking a single active object (light beam) across the array
+* `37_flat_act1_uneq.mp4`: A single active object (light beam) crossing the array.
 
-* Two active objects with different intensities moving across the array
+* `37_flat_track_uneq.mp4`: Tracking a single active object (light beam) across the array.
 
-* Speed estimation of an active object (1.5m/sec)
+* `37_flat_act3_uneq.mp4`: Two active objects with different intensities moving across the array.
+
+* `37_flat_speed.mp4`: Speed estimation of an active object (1.5m/sec).
