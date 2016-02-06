@@ -24,8 +24,10 @@ This method utilizes ST factory-installed bootloader and permits updating MCU fi
 | ------ | ------ | ------ |
 | **HO01R1** | P1 | 13 |
 | **HO01R2** | P1, P5 | 13, 17 |
+| **HO01R3** | P1 | P1 |
 | **HO02R0** | P1 | 13 |
 | **HO02R1** | P1, P5 | 13, 17 |
+| **HO02R2** | P1 | P1 |
 | **PO01R0** | P2 | 12 |
 | **PO02R0** | P2 | 12 |
 
