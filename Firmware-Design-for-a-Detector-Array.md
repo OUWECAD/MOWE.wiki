@@ -21,7 +21,7 @@ These are the recommended steps to create a new detector array design easily:
 
 7. Adjust synchronization delays for master (`main.c`:`FrontEndTask`) and slaves (`main.c`:`SampleAndForward`).
 
-8. Modify Uplink DMAs (slaves) and port status (master and slaves) in for  in `main.c`:`StreamSetup`.
+8. Modify Uplink DMAs (slaves) and port status (master and slaves) in `main.c`:`StreamSetup`.
 
 9. Modify data transmit commands in `main.c`:`SampleAndForward`:
   - Data location (data array index)
@@ -29,4 +29,10 @@ These are the recommended steps to create a new detector array design easily:
   - Estimated delay (transmission time + guard time).
 Also estimate master's transmission delay in `main.c`:`FrontEndTask`.
 
-10. 
+10. Setup Downlink DMAs (master and slaves) in `main.c`:`StreamSetup`.
+
+11. Calculate downlink delays for master (`main.c`:`FrontEndTask`) and slaves (`main.c`:`SampleAndForward`). Downlink delay for a module is the sum of the downlink delay of the previous module plus transmission delay for that module. In case the module considered receives data from more than one route, the route with the longest delay is chosen.
+
+12. Define required modules/configurations and compile the firmware for all
+
+**Note**: the master downlink delay and transmission delay can be used to estimate the array's maximum scan rate. The rate can also be measured by calling the `stream` command without a rate parameter, which will start streaming at the maximum possible rate. The output can be recorded for a specific time to calculate the maximum scan rate.
