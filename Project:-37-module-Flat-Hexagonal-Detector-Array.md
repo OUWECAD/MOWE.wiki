@@ -10,15 +10,15 @@ The 37-module flat hexagonal array shown below was constructed as an example of 
 
 Serial port baudrate should be set to 3000000.
 
-![37_flat1](https://github.com/OUWECAD/MOWE/blob/master/Projects/37-Flat-Detector-Array/Pictures/1.jpg)
-![37_flat2](https://github.com/OUWECAD/MOWE/blob/master/Projects/37-Flat-Detector-Array/Pictures/2.jpg)
-![37_flat3](https://github.com/OUWECAD/MOWE/blob/master/Projects/37-Flat-Detector-Array/Pictures/3.jpg)
-![37_flat4](https://github.com/OUWECAD/MOWE/blob/master/Projects/37-Flat-Detector-Array/Pictures/4.jpg)
-![37_flat5](https://github.com/OUWECAD/MOWE/blob/master/Projects/37-Flat-Detector-Array/Pictures/5.jpg)
+![37_flat1](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/1.jpgg)
+![37_flat2](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/2.jpg)
+![37_flat3](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/3.jpg)
+![37_flat4](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/4.jpg)
+![37_flat5](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/5.jpg)
 
 The array _electrical backbone_ (built out of DMA streams) is shown in below. Module 1 is the master. 
 
-![37_flat_DMA](https://github.com/OUWECAD/MOWE/blob/master/Projects/37-Flat-Detector-Array/Pictures/routes_37_flat.PNG)
+![37_flat_DMA](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/routes_37_flat.PNG)
 
 ## Results
 The Matlab file `37_flat.m` is used to read captured data offline and plot graphs and record videos. The intensity values can be equalized to compensate for sensitivity variations between modules or can be left as is. Also, if some modules have different load resistors, this can be corrected in the Matlab file as is the case with module 1. Below are some video recordings of various demonstrations.
