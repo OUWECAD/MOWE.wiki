@@ -59,7 +59,7 @@ This table provides some useful electrical characteristics for current MOWE modu
 ## Mechanical Specifications
 Module weight and cost are not to be taken precisely rather as rough estimates to aid in planning projects. Note that cost is calculated per module for a minimum order of 1000 pieces and varies considerably depending on your supplier.
  
-| Module | HO01R1 | HO01R2 | HO02R0 | HO02R1 | PO01R0 | PO02R0 |
+| Module | HO01R1/HO01R3 | HO01R2 | HO02R0/HO02R2 | HO02R1 | PO01R0 | PO02R0 |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | **Optical resolution** | 30mm | 20mm | 30mm | 20mm | 30mm | 30mm |  
 | **Module shape** | hexagon | hexagon | hexagon | hexagon | pentagon | pentagon |  
@@ -90,6 +90,16 @@ Module mechanical dimensions can be obtained [here](https://github.com/OUWECAD/M
 | **P4** (PB_3, PB_4) | USART 5 | 16 |
 | **P5** (PB_6, PB_7) | USART 1 | 17 |
 | **P6** (PA_0, PA_1) | USART 4 | 18 |
+
+### **HO01R3, HO02R2**
+| Name(TX Pin, RX Pin) | UART | Port Label |
+| -------------------- | ---- | ---------- |
+| **P1** (PA_2, PA_3) | USART 2 | P1 |
+| **P2** (PC_4, PC_5) | USART 3 | P2 |
+| **P3** (PC_6, PC_7) | USART 7 | P3 |
+| **P4** (PC_8, PC_9) | USART 8 | P4 |
+| **P5** (PC_10, PC_11) | USART 4 | P5 |
+| **P6** (PB_6, PB_7) | USART 1 | P6 |
 
 ### **PO01R0, PO02R0**
 | Name(TX Pin, RX Pin) | UART | Port Label |
