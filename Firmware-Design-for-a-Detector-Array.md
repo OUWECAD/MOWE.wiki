@@ -35,4 +35,4 @@ Also estimate master's transmission delay in `main.c`:`FrontEndTask`.
 
 12. Define required modules/configurations and compile the firmware for all
 
-**Note**: the master downlink delay and transmission delay can be used to estimate the array's maximum scan rate. The rate can also be measured by calling the `stream` command without a rate parameter, which will start streaming at the maximum possible rate. The output can be recorded for a specific time to calculate the maximum scan rate.
+**Note**: the master downlink delay and transmission delay can be used to estimate the array's maximum scan rate. The rate can also be measured by calling the `stream` command without a rate parameter, which will start streaming at the maximum possible rate. The output can then be recorded for a specific time to calculate the maximum scan rate.
