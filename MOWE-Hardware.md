@@ -24,8 +24,10 @@
 MOWE hardware consists currently of the following modules:
 - [HO01R1](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO01R1.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 30mm optical resolution.
 - [HO01R2](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO01R2.pdf): Hexagon receiver with VEMT3700/VEMT3700F - 20mm optical resolution.
+- [HO01R3](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO01R3.pdf): Updated version of H01R1. Port numbers are replaced with port names and UART/port distribution was modified.
 - [HO02R0](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO02R0.pdf): Hexagon transmitter with VSMY2850G - 30mm optical resolution.
 - [HO02R1](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO02R1.pdf): Hexagon transmitter with VSMY2850G - 20mm optical resolution.
+- [HO02R2](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/HO02R2.pdf): Updated version of H02R0. Transistor footprint is fixed. Port numbers are replaced with port names and UART/port distribution was modified.
 - [PO01R0](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/PO01R0.pdf): Pentagon receiver with VEMT3700/VEMT3700F compatible with hexagons 30mm optical resolution.
 - [PO02R0](https://github.com/OUWECAD/MOWE/blob/master/Hardware/Modules/PO02R0.pdf): Pentagon transmitter with VSMY2850G compatible with hexagons 30mm optical resolution.
 
