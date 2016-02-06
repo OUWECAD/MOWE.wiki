@@ -1,7 +1,6 @@
 ##Table of Contents
 **[Project Description](#project-description)**  
 **[Results](#results)**   
-**[How to run?](#how-to-run)**  
 
 ***
 
