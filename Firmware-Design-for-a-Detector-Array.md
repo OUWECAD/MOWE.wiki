@@ -21,6 +21,12 @@ These are the recommended steps to create a new detector array design easily:
 
 7. Adjust synchronization delays for master (`main.c`:`FrontEndTask`) and slaves (`main.c`:`SampleAndForward`).
 
-8. Modify Uplink DMAs and port status in for master and slaves in `main.c`:`StreamSetup`.
+8. Modify Uplink DMAs (slaves) and port status (master and slaves) in for  in `main.c`:`StreamSetup`.
 
-9.
+9. Modify data transmit commands in `main.c`:`SampleAndForward`:
+  - Data location (data array index)
+  - Number of bytes to transmit.
+  - Estimated delay (transmission time + guard time).
+Also estimate master's transmission delay in `main.c`:`FrontEndTask`.
+
+10. 
