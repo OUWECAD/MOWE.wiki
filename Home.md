@@ -58,7 +58,7 @@ MOWE Firmware wiki can be found [here](https://github.com/OUWECAD/MOWE/wiki/MOWE
 - **[MOWE Automatic Topology Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) (ATG)**
 
 ## MOWE Projects
-- 37-module hexagonal flat detector array. ([here]https://github.com/OUWECAD/MOWE/wiki/Project:-37-module-Flat-Hexagonal-Detector-Array)).
+- 37-module hexagonal flat detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-37-module-Flat-Hexagonal-Detector-Array)).
 - 20-module spherical detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-20-module-Spherical-Detector-Array))
 - Optical Indoor Localization using MOWE, University of Tulsa, Capstone project Fall 2015. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Optical-Indoor-Localization-using-MOWE)).
 - Testing maximum inter-array speed using DMA streams ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Testing-Inter-Array-Streaming-Speed)).
