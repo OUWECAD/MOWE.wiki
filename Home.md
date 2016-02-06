@@ -62,3 +62,6 @@ MOWE Firmware wiki can be found [here](https://github.com/OUWECAD/MOWE/wiki/MOWE
 - 20-module spherical detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-20-module-Spherical-Detector-Array))
 - Optical Indoor Localization using MOWE, University of Tulsa, Capstone project Fall 2015. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Optical-Indoor-Localization-using-MOWE)).
 - Testing maximum inter-array speed using DMA streams ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Testing-Inter-Array-Streaming-Speed)).
+
+
+For a step-by-step guide about creating a new detector array deign, check this [page](https://github.com/OUWECAD/MOWE/wiki/Firmware-Design-for-a-Detector-Array).
