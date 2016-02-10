@@ -22,6 +22,7 @@ These are the recommended steps to create a new detector array design easily:
 7. Adjust synchronization delays for master (`main.c`:`FrontEndTask`) and slaves (`main.c`:`SampleAndForward`).
 
 8. Modify Uplink DMAs (slaves) and port status (master and slaves) in `main.c`:`StreamSetup`.
+   **Note**: Even the last module in the branch must enable its upload DMA because triggers the DMA interrupt that runs the streaming code.
 
 9. Modify data transmit commands in `main.c`:`SampleAndForward`:
   - Data location (data array index)
