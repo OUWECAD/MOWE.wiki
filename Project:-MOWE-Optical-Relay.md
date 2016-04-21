@@ -1,4 +1,4 @@
-### Introduction:
+### Introduction
 
 
 ### Summary of the Project
