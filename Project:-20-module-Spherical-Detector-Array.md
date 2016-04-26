@@ -6,8 +6,9 @@
 
 ## Project Description
 
+A truncated icosahedron (e.g., soccer ball) is comprised of 20 hexagons and 12 pentagons. We use this shape to construct a spherical array using the hexagonal faces only, thus achieving low complexity, omnidirectional FoV, and contiguous array design. (See below.) The array electrical backbone was designed as five parallel routes with maximum array depth of 5 hops. Maximum measured scan rate reached 1581Hz when reporting a 16-bit per module.
 
-Serial port baudrate should be set to 3000000.
+Serial port baudrate should be set to 3000000 and data is read from module 1. The array topology is available in the subfolder `/Firmware/Inc/topology_sph_hexaRX.h`.
 
 ![37_flat1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/1.jpg)
 ![37_flat2](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/2.jpg)
