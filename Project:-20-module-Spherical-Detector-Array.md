@@ -16,9 +16,10 @@ Serial port baudrate should be set to 3000000 and data is read from module 1. Th
 ![37_flat4](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/4.jpg)
 ![37_flat5](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/5.jpg)
 
+After data is read in Matlab, discrete measurement points are 3D-interpolated and then fitted to a spherical surface yielding a reconstruction of the field-of-view (FoV) right on the array surface. The Matlab file `DetArr_20_sphere.m` is used to read captured data offline and plot graphs and record videos.
 
 ## Results
-The Matlab file `DetArr_20_sphere.m` is used to read captured data offline and plot graphs and record videos. The following video recordings represent various experiments.
+The following video recordings represent various simple experiments using the spherical array.
 
 * [20 sphere act1](https://youtu.be/-eBcuHMXF0g): Active user (light beam) traveling across the spherical array.
 
