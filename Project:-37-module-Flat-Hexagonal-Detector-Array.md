@@ -20,7 +20,7 @@ The array _electrical backbone_ (built out of DMA streams) is shown in below. Mo
 ![37_flat_DMA](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/routes_37_flat.PNG)
 
 ## Results
-The Matlab file `37_flat.m` is used to read captured data offline and plot graphs and record videos. The intensity values can be equalized to compensate for sensitivity variations between modules or can be left as is. Also, if some modules have different load resistors, this can be corrected in the Matlab file as is the case with module 1. The folder `Animations` contains video recordings of the following demonstrations:
+The Matlab file `37_flat.m` is used to read captured data offline and plot graphs and record videos. The intensity values can be equalized to compensate for sensitivity variations between modules or can be left as is. Also, if some modules have different load resistors, this can be corrected in the Matlab file as is the case with module 1. 
 
 * [37_flat_pas_uneq](https://youtu.be/4k6IbVUMXlg): A passive object crossing the array (unequalized modules).
 
