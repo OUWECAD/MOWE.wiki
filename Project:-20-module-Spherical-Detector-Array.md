@@ -38,14 +38,26 @@ The subfolder `Mechanical` contains Solidworks parts and assemblies used in this
 * `Sphere Frame.SLDASM`: A cage-style protection frame with a pentagon base and a hollowed screw attachment.
 ![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Sphere%20Frame.JPG)
 
-* `optical_table_holder_150m_quad.SLDPRT`: Quad-legged, 150-mm-height optical table holder. The holder accepts Makerbolt screw attachments and is made hollowed to allow wires to run inside from the terminal to the table.
+* `optical_table_holder_100m.SLDPRT`: Doubled-legged, 100-mm-height optical table holder. The holder accepts Makerbolt screw attachments and is made hollowed to allow wires to run inside from the terminal to the table.
 ![mech2](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/optical_table_holder_100m.JPG)
 
-* `optical_table_holder_100m.SLDPRT`: Doubled-legged, 100-mm-height optical table holder. Similar to the one above.
+* `optical_table_holder_150m_quad.SLDPRT`: Quad-legged, 150-mm-height optical table holder. Similar to the one above. 
 ![mech3](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/optical_table_holder_150m_quad.JPG)
+
+* `Truncated icosahedron shell.SLDPRT`: The cage-style shell frame without the base and screw attachment.
 ![mech4](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Truncated%20icosahedron%20shell.JPG)
+
+* `sphere_30mm.SLDASM`: An inner support frame with screw holes. This frame can be used temporarily to fix modules on one half and solder them. Then join the two halfs together. It can also be used permanently in case bottom-face solderings are not required. Note that not all holes have the same diameter
 ![mech5](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/sphere_30mm.JPG)
+
+* `Truncated icosahedron.SLDPRT`: A solid truncated icosahedron model that can be used to create various shells and frames. 
 ![mech6](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Truncated%20icosahedron.JPG)
+
+* `HO01R1.SLDPRT`: 1:1 model of a 30-mm hexagonal module (HO01R1).
 ![mech7](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/HO01R1.JPG)
+
+* `PO02R0.SLDPRT`: 1:1 model of a 30-mm-compatible pentagonal module (PO02R0).
 ![mech8](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/PO02R0.JPG)
+
+* `Makerbolt_mod.SLDPRT`: A modified Makerbolt screw section.
 ![mech9](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Makerbolt_mod.JPG)
