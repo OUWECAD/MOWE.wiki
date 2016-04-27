@@ -35,8 +35,13 @@ The following video recordings represent various simple experiments using the sp
 ## 3D Printing
 The subfolder `Mechanical` contains Solidworks parts and assemblies used in this project and other projects related to spherical terminals. Feel free to modify the designs or do your own! 
 
+* `Sphere Frame.SLDASM`: A cage-style protection frame with a pentagon base and a hollowed screw attachment.
 ![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Sphere%20Frame.JPG)
+
+* `optical_table_holder_150m_quad.SLDPRT`: Quad-legged, 150-mm-height optical table holder. The holder accepts Makerbolt screw attachments and is made hollowed to allow wires to run inside from the terminal to the table.
 ![mech2](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/optical_table_holder_100m.JPG)
+
+* `optical_table_holder_100m.SLDPRT`: Doubled-legged, 100-mm-height optical table holder. Similar to the one above.
 ![mech3](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/optical_table_holder_150m_quad.JPG)
 ![mech4](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Truncated%20icosahedron%20shell.JPG)
 ![mech5](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/sphere_30mm.JPG)
