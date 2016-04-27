@@ -59,5 +59,5 @@ The subfolder `Mechanical` contains Solidworks parts and assemblies used in this
 * `PO02R0.SLDPRT`: 1:1 model of a 30-mm-compatible pentagonal module (PO02R0).
 ![mech8](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/PO02R0.JPG)
 
-* `Makerbolt_mod.SLDPRT`: A modified Makerbolt screw section.
+* `Makerbolt_mod.SLDPRT`: A modified, hollowed Makerbolt screw part.
 ![mech9](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Mechanical/Makerbolt_mod.JPG)
