@@ -11,6 +11,8 @@ A truncated icosahedron (e.g., soccer ball) is comprised of 20 hexagons and 12 p
 
 Serial port baudrate should be set to 3000000 and data is read from module 1. The array topology is available in the subfolder `/Firmware/Inc/topology_sph_hexaRX.h`.
 
+![20_sph6](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/6.jpg)
+![20_sph7](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/7.jpg)
 ![20_sph1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/1.jpg)
 ![20_sph2](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/2.jpg)
 ![20_sph3](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/3.jpg)
@@ -23,6 +25,7 @@ After data is read in Matlab, discrete measurement points are 3D-interpolated an
 The following video recordings represent various simple experiments using the spherical array. Click on each picture to open the video in YouTube.
 
 * [20 sphere act1](https://youtu.be/-eBcuHMXF0g): Active user (light beam) traveling across the spherical array.
+[![20 sphere act1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/8.jpg)](https://youtu.be/-eBcuHMXF0g)
 
 * [20 sphere act2](https://youtu.be/-6s6hUOqlC4): Active user (light beam) rotating around the spherical array.
 
