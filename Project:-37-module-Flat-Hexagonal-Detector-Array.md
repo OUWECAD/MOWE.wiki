@@ -24,12 +24,24 @@ The Matlab file `37_flat.m` is used to read captured data offline and plot graph
 
 * [37_flat_pas_uneq](https://youtu.be/4k6IbVUMXlg): A passive object crossing the array (unequalized modules).
 
-* [37_flat_pas_eq.mp4](https://youtu.be/JId6iqGDc4Q): A passive object crossing the array (equalized version).
+[![37_flat_pas_uneq](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/6.jpg)](https://youtu.be/4k6IbVUMXlg)
 
-* [37_flat_act1_uneq.mp4](https://youtu.be/_y-Fb38Xlkw): A single active object (light beam) crossing the array.
+* [37_flat_pas_eq](https://youtu.be/JId6iqGDc4Q): A passive object crossing the array (equalized version).
 
-* [37_flat_track_uneq.mp4](https://youtu.be/n_CxQFL5BKI): Tracking a single active object (light beam) across the array.
+[![37_flat_pas_eq](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/7.jpg)](https://youtu.be/JId6iqGDc4Q)
 
-* [37_flat_act3_uneq.mp4](https://youtu.be/ra3ezBgL5Ac): Two active objects with different intensities moving across the array.
+* [37_flat_act1_uneq](https://youtu.be/_y-Fb38Xlkw): A single active object (light beam) crossing the array.
 
-* [37_flat_speed.mp4](https://youtu.be/uHcF_HLBd3M): Speed estimation of an active object (1.5m/sec).
+[![37_flat_act1_uneq](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/8.jpg)](https://youtu.be/_y-Fb38Xlkw)
+
+* [37_flat_track_uneq](https://youtu.be/n_CxQFL5BKI): Tracking a single active object (light beam) across the array.
+
+[![37_flat_track_uneq](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/9.jpg)](https://youtu.be/n_CxQFL5BKI)
+
+* [37_flat_act3_uneq](https://youtu.be/ra3ezBgL5Ac): Two active objects with different intensities moving across the array.
+
+[![37_flat_act3_uneq](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/10.jpg)](https://youtu.be/ra3ezBgL5Ac)
+
+* [37_flat_speed](https://youtu.be/uHcF_HLBd3M): Speed estimation of an active object (1.5m/sec).
+
+[![37_flat_speed](https://github.com/OUWECAD/MOWE/blob/master/Projects/37%20Flat%20Detector%20Array/Pictures/11.jpg)](https://youtu.be/uHcF_HLBd3M)
