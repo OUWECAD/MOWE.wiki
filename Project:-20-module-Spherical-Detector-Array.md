@@ -25,15 +25,24 @@ After data is read in Matlab, discrete measurement points are 3D-interpolated an
 The following video recordings represent various simple experiments using the spherical array. Click on each picture to open the video in YouTube.
 
 * [20 sphere act1](https://youtu.be/-eBcuHMXF0g): Active user (light beam) traveling across the spherical array.
+
 [![20 sphere act1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/8.jpg)](https://youtu.be/-eBcuHMXF0g)
 
 * [20 sphere act2](https://youtu.be/-6s6hUOqlC4): Active user (light beam) rotating around the spherical array.
 
+[![20 sphere act2](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/9.jpg)](https://youtu.be/-6s6hUOqlC4)
+
 * [20 sphere back1](https://youtu.be/WRYsNBLTzdA): Background light recording (from the desk).
+
+[![20 sphere back1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/10.jpg)](https://youtu.be/WRYsNBLTzdA)
 
 * [20 sphere back2](https://youtu.be/252e2H5P5QA): Background light recording (from the ceiling).
 
+[![20 sphere back2](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/11.jpg)](https://youtu.be/252e2H5P5QA)
+
 * [20 sphere pas1](https://youtu.be/1tKFg8EU1PU): Passive object crossing a spherical array.
+
+[![20 sphere pas1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/12.jpg)](https://youtu.be/1tKFg8EU1PU)
 
 ## 3D Printing
 The subfolder `Mechanical` contains Solidworks parts and assemblies used in this project and other projects related to spherical terminals. Feel free to modify the designs or do your own! 
