@@ -5,7 +5,7 @@
 ***
 
 ## Project Description
-The 37-module flat hexagonal array shown below was constructed as an example of arrays with large spatial coverage. Its combined FoV cross-section area is 299.8 cm^2 at the convergence distance (dR=8.66mm from the array surface.) Maximum measured scan rate reached 794 Hz when reporting back 74 bytes per scan. Further tuning as well as increasing the serial ports baudrate can push the scan rate well above 1 KHz. Each module takes a 12-bit ADC sample and reports it back in a 16-bit value, which renders the four most significant bits (MSB) redundant (They can be used for signaling or data integrity.) The array measures 21 cm from corner to corner, weighs about 75 grams, and costs less than $200to build.
+The 37-module flat hexagonal array shown below was constructed as an example of arrays with large spatial coverage. Its combined FoV cross-section area is 299.8 cm^2 at the convergence distance (dR=8.66mm from the array surface.) Maximum measured scan rate reached 794 Hz when reporting back 74 bytes per scan. Further tuning as well as increasing the serial ports baudrate can push the scan rate well above 1 KHz. Each module takes a 12-bit ADC sample and reports it back in a 16-bit value, which renders the four most significant bits (MSB) redundant (They can be used for signaling or data integrity.) The array measures 21 cm from corner to corner, weighs about 75 grams, and costs less than $200 to build.
 
 Serial port baudrate should be set to 3000000.
 
