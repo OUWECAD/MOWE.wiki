@@ -15,6 +15,6 @@ Serial port baudrate should be set to 3000000 and data is read from module 1. Th
 ![12_inhomo3](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/3.jpg)
 
 ## Results
-The image below shows a snapshot of array measurements of the 850nm laser. As expected, only respective detectors at 850nm captured the laser. A 980nm laser was captured by both types of detectors but with different responsivity levels.
+The image below shows a snapshot of array measurements of the 850nm laser. As expected, only respective detectors at 850nm captured the laser. A 980nm laser was captured by both types of detectors but with different gains.
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/4.jpg)
