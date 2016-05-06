@@ -1,7 +1,11 @@
 ##Table of Contents
-**[Introduction](#introduction)**  
-**[Project Summary](#project-summary)**   
+
+**[Introduction](#introduction)** 
+
+**[Project Summary](#project-summary)** 
+
 **[Hardware Design](#hardware-design)** 
+
 **[Code Developed](#code-developed)** 
 
 ***
