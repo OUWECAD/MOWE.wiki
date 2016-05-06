@@ -1,5 +1,7 @@
 ##Table of Contents
 
+**[Team](#team)** 
+
 **[Introduction](#introduction)** 
 
 **[Project Summary](#project-summary)** 
@@ -10,6 +12,8 @@
 
 ***
 
+## Team
+**Will Nichols** and **Brian Gilder**, Senior Electrical Engineering students at the **University of Tulsa**. This project was submitted for **Spring 2016 Senior Design II** class.
 
 ## Introduction
 One of the problems with free-space optics for communication is the relative ease for a channel to be blocked by external interference, such as fog or other physical barriers. Sending an identical  transmission along multiple paths mitigates this risk, since if one transmission is interrupted the data can still be received by the target. This project developed relay modules capable of sending a transmission along multiple paths.
