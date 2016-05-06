@@ -25,9 +25,10 @@ All wooden support blocks were roughly 1.25” cubes. The MOWE chips were affixe
 
 # Code Developed
 ### Files Created: 
-`relay.c, relay.h, topology_relay.h`
+**relay.c, relay.h, topology_relay.h**
+
 ### Modifications to existing files: 
-`FreeRTOS.h`:
+**FreeRTOS.h:**
 Timers are required for the switch module’s transmitter and the originating transmitter. Must configure timers in FreeRTOS.h using the following code:
 
 `#ifndef configUSE_TIMERS`
@@ -56,50 +57,65 @@ Timers are required for the switch module’s transmitter and the originating tr
 
 `#endif`
 
-aos.h:
-Add #include relay.h and the appropriate topology file for your project.
-relay.h macro definitions:
+**aos.h:**
 
-THRESHOLD
+Add #include relay.h and the appropriate topology file for your project.
+
+**relay.h macro definitions:**
+
+`THRESHOLD`
+
 Values used to set the threshold between a 1 and a 0. Two values were used since our project had links of multiple distances. This value may be changed freely to fit the required application.
 
-MSDATARATE
+`MSDATARATE`
+
 Rate, in milliseconds, of transmission data. Used for both sending and receiving. Default value: 100
 
-STREAM_TIMEOUT
+`STREAM_TIMEOUT`
+
 Time, in milliseconds, before a stream times out. Only used by swtich Tx modules. If no signal is detected within this time, the active stream will switch. Default value: 1000
 
-MESSAGE_LENGTH
+`MESSAGE_LENGTH`
+
 Length, in characters (bytes) of the message being transmitted. Used by both the sending module and the switch Tx module. 
 
-MESSAGE
+`MESSAGE`
+
 Text to be sent by the transmitting module
 
-relay.c functions:
+**relay.c functions:**
 
-void relaySetup(void)
+`void relaySetup(void)`
+
 This function initializes the relay modules. This function automatically adjusts for the type of module and its position in the relay if TX,RX,SWITCH, and SPLITTER are properly defined for the current module. Uses P1 and possibly P2 by default (P2 used for splitter and switch).
-A receiver will enter an infinite loop in this function, as will a switch.
-A transmitter will exit this function, but the front-end LED will be in use, as will the P1 port.
-A switch node will print status information to P1 if a computer is connected to the Tx side, which is otherwise unused.
+* A receiver will enter an infinite loop in this function, as will a switch.
+* A transmitter will exit this function, but the front-end LED will be in use, as will the P1 port.
+* A switch node will print status information to P1 if a computer is connected to the Tx side, which is otherwise unused.
 
-void debugThreshold(void)
+`void debugThreshold(void)`
+
 Available if _debug_threshold is defined. Repeatedly prints the current value of the receiver to P1 for debugging purposes. This should be used to determine the needed threshold values in the intended lighting conditions.
 
-void vTimerCallbackSend( TimerHandle_t xTimer )
+`void vTimerCallbackSend( TimerHandle_t xTimer )`
+
 Available if _data_test is defined. Timer interrupt service routine for sending data bits at reliable intervals. Not strictly necessary for the operation of the relay system,but used to test data communications. Should only be called as an ISR. See http://www.freertos.org/RTOS-software-timer.html and http://www.freertos.org/FreeRTOS-Software-Timer-API-Functions.html for a more detailed explaination of the use of timers.
 
-void dataTest(void)
+`void dataTest(void)`
+
 Available if _data_test is defined. Initializes the timer to send data via the front-end LED. The rate of transmission is defined by MSDATARATE in relay.h. Enters an infinite loop and does not return. Used to test transmitting data, and is not required for the function of the relays.
 
-void vTimerCallbackSwitch( TimerHandle_t xTimer )
+`void vTimerCallbackSwitch( TimerHandle_t xTimer )`
+
 Available if TX and SWITCH are defined. Timer interrupt service routine for changing active stream if the currently active stream has gone silent for some time. The amount of time is defined by STREAM_TIMEOUT in relay.h. This function is intended for internal use only, and is only intended to be called as an ISR. See http://www.freertos.org/RTOS-software-timer.html and http://www.freertos.org/FreeRTOS-Software-Timer-API-Functions.html for a more detailed explaination of the use of timers.
 
-void vTimerCallbackReceive( TimerHandle_t xTimer )
+`void vTimerCallbackReceive( TimerHandle_t xTimer )`
+
 Available if TX and SWITCH are defined. Timer interrupt service routine for receiving data at a constant rate defined by MSDATARATE in relay.h. This function is intended for internal use only, and is only intended to be called as an ISR. See http://www.freertos.org/RTOS-software-timer.html and http://www.freertos.org/FreeRTOS-Software-Timer-API-Functions.html for a more detailed explaination of the use of timers.
 
-void relayDMASetup(UART_HandleTypeDef* huart, uint8_t * dest, uint16_t num)
+`void relayDMASetup(UART_HandleTypeDef* huart, uint8_t * dest, uint16_t num)`
+
 Sets up a DMA stream from the specified port (huart) to the specified destination address (dest) of the specified size in bytes (num). Used internally to setup the DMA streams for the Tx modules.
 
-void relayDMASetup2(UART_HandleTypeDef* huart, uint8_t * dest, uint16_t num)
+`void relayDMASetup2(UART_HandleTypeDef* huart, uint8_t * dest, uint16_t num)`
+
 Sets up a DMA stream from the specified port (huart) to the specified destination address (dest) of the specified size in bytes (num). Used internally to setup the DMA streams for the switch Tx module.
