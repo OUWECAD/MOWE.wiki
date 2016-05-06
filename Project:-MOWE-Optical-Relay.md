@@ -1,22 +1,19 @@
 ##Table of Contents
 **[Introduction](#introduction)**  
-**[Summary of the Project](#summary-of-the-project)**   
+**[Project Summary](#project-summary)**   
+**[Hardware Design](#hardware-design)** 
+**[Code Developed](#code-developed)** 
 
 ***
 
-### Introduction
 
-
-### Summary of the Project
-
-
-# Introduction
+## Introduction
 One of the problems with free-space optics for communication is the relative ease for a channel to be blocked by external interference, such as fog or other physical barriers. Sending an identical  transmission along multiple paths mitigates this risk, since if one transmission is interrupted the data can still be received by the target. This project developed relay modules capable of sending a transmission along multiple paths.
 
-# Project Summary
+## Project Summary
 For this project, three specialized sets of modules (nodes) were developed. The first, and simplest, was the relay node, comprised of one receiver and one transmitter. This node simply retransmits the information it receives further along the network. This can both boost the signal strength of the transmission and redirect it. The second node developed is the splitter node, which is comprised of one receiver and two transmitters. This node sends the data it receives to two nodes further in the network, both nodes receiving identical copies of the data. The final node developed was the switch node, comprised of two receivers and one transmitter. This node detects if a stream is active or blocked (has not seen a high value for at least one second), and switches to an active stream accordingly.
 
-# Hardware Design
+## Hardware Design
 In the interest of simplicity and space minimization, our nodes were arranged 90° from each other. From the initial relay node, connected to a computer, the next downstream node is the splitter. The signal is split and sent to two simple relay nodes along the interruptible paths (the paths with greater lengths designed to test the switch’s functionality by giving the option of blocking the transmission path between nodes) and received by two more simple relays which then redirect their signals to the switch node at the end of the network. A topological image follows:
 
 Each node was constructed from the necessary number of receiver and transmitter chips, given the particular node configuration (relay, switch, splitter). The nodes were connected via wires between data ports, allowing for more flexibility in placement and reconfigurable options for redesigning or adapting each node. By using the wire attachments, physical nodes need not have the chips soldered to each other, but instead can have them spaced as closely or as far apart as needed. This also allowed for “impossible” configurations, such as directly back-to-back, which could not be achieved due to soldering restrictions with respect to data and ground ports on the backs of individual chips.
@@ -29,7 +26,7 @@ By using the threaded bolts, nodes could be rotationally aligned in order to ens
 
 All wooden support blocks were roughly 1.25” cubes. The MOWE chips were affixed directly to the appropriate faces of the cubes by nails through the MOWE chips’ fastener holes. The wooden structural board is 30.5” by 24.5”. This gave us enough space to place all nodes with acceptable buffer distance to ensure the minimum distance requirements were met, while still allowing for portability of the project itself. 
 
-# Code Developed
+## Code Developed
 ### Files Created: 
 **relay.c, relay.h, topology_relay.h**
 
