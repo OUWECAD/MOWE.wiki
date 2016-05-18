@@ -33,39 +33,114 @@ As expected, some inter-array communication errors and delays might affect the m
 rates. However, this does not prevent the other signal from being decoded correctly most of the times. The array was sampled at 500Hz in this experiment and the transmitter signals were random streams at 1Hz and 10Hz for the 850nm and the 980nm lasers, respectively. These figures are a proof-of-concept and can be increased many folds. It is also worth noting that this simple experiment can be expanded in many directions to feature more detectors, different geometries and more wavelengths. The modified code for this experiment is hosted in `Firmware2` folder. Only modules 2 and 5 were modified. In module 1, the data transmission to PC was halted to increase array scan rate.
 
 Below is the experimental setup. An 850nm laser is supplied via fiber from a 1Hz random modulated source. The 980nm laser
-is a fixed source and is modulated via a slotted disc controlled by a servo motor. (A MOWE-based servo motor controller project can be found [here](https://github.com/OUWECAD/MOWE/wiki/Project:-Servo-Motor-Controller).) Only modules 2 & 5 are used in this array. Module 2 controls three GPIOs (TX pins of P1, P2, and P3). P1 outputs the digitized overlapping signal captured by module 2; P2 outputs the decoded 850nm signal; and P3 outputs the 980nm signal captured by module 5 and transmitted to module 2. 200 samples (array scans) are collected for each cycle, processed, filtered and then outputs are generated.
+is a fixed source and is modulated via a slotted disc controlled by a servo motor running at 5 rpm. (A MOWE-based servo motor controller project can be found [here](https://github.com/OUWECAD/MOWE/wiki/Project:-Servo-Motor-Controller).) Only modules 2 & 5 are used in this array. Module 2 controls three GPIOs (TX pins of P1, P2, and P3). P1 outputs the digitized overlapping signal captured by module 2; P2 outputs the decoded 850nm signal; and P3 outputs the 980nm signal captured by module 5 and transmitted to module 2. 200 samples (array scans) are collected for each cycle, processed, filtered and then outputs are generated.
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/6.jpg)
 
+Below are some captures signals along with their description and setup.
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0000TEK.JPG)
 
+ch1 > NA
+ch2 > 850nm detector - 850nm signal (1Hz)
+ch3 > 940nm detector
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0001TEK.JPG)
+
+ch1 > NA
+ch2 > NA
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0002TEK.JPG)
 
+ch1 > 850nm detector - 980nm signal (~10Hz) (motor peed 5 rpm)
+ch2 > decoded 850nm signal
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor peed 5 rpm) after being transmitted to 850nm detector
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0003TEK.JPG)
+
+ch1 > 850nm detector - 850nm signal measured (1Hz)
+ch2 > decoded 850nm signal
+ch3 > 940nm detector - 
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0004TEK.JPG)
 
+ch1 > 850nm detector - on when both overlapping signals are on
+ch2 > decoded 850nm signal
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0005TEK.JPG)
+
+ch1 > 850nm detector - on when both overlapping signals are on
+ch2 > decoded 850nm signal
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0007TEK.JPG)
 
+ch1 > 850nm detector - on when both overlapping signals are on
+ch2 > decoded 850nm signal ( signal envelope ) (1Hz)
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
+
+A remaining noise chip in the decoded 850nm signal (after filtering other chips)
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0008TEK.JPG)
+
+ch1 > 850nm detector - on when both overlapping signals are on
+ch2 > decoded 850nm signal ( signal envelope ) (1Hz)
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0009TEK.JPG)
 
+ch1 > 850nm detector - both overlapping signals 
+ch2 > decoded 850nm signal ( signal envelope ) (1Hz)
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0010TEK.JPG)
+
+ch1 > 850nm detector - 980nm signal
+ch2 > decoded 850nm signal 
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0011TEK.JPG)
 
+ch1 > 850nm detector - both overlaping signals
+ch2 > decoded 850nm signal (1Hz)
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0012TEK.JPG)
+
+ch1 > 850nm detector - both overlaping signals
+ch2 > decoded 850nm signal (1Hz)
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
+
+One remaining chip in 850nm signal after filtering the others and one signal dip in the signal envelope
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0013TEK.JPG)
 
+ch1 > 850nm detector - both overlaping signals
+ch2 > decoded 850nm signal (1Hz)
+ch3 > 940nm detector - 980nm signal (~10Hz) (motor speed 5 rpm) after being transmitted to 850nm detector
+
+One remaining chip in 850nm signal after filtering the others
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0014TEK.JPG)
+
+ch1 > 850nm detector - both overlaping signals
+ch2 > decoded 850nm signal (1Hz)
+ch3 > 940nm detector - 980nm signal (~20Hz) (motor speed 20 rpm) (under sampled) after being transmitted to 850nm detector
+
+Some remaining chips in 850nm signal after filtering the others 
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0015TEK.JPG)
 
+ch1 > 850nm detector - both overlaping signals
+ch2 > decoded 850nm signal (1Hz)
+ch3 > 940nm detector - 980nm signal (~3Hz) (motor speed 2 rpm) after being transmitted to 850nm detector
+
+One remaining chip in 850nm signal after filtering the others 
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0016TEK.JPG)
+
+ch1 > 850nm detector - both overlaping signals
+ch2 > decoded 850nm signal (1Hz)
+ch3 > 940nm detector - 980nm signal (~3Hz) (motor speed 2 rpm) after being transmitted to 850nm detector
