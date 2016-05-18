@@ -25,6 +25,8 @@ The image below shows a snapshot of array measurements of the 850nm laser. As ex
 
 980nm laser measurement
 
+***
+
 ## Decoding Overlapped Signals via Wavelength Diversity
 
 To demonstrate wavelength diversity in MOWE-based arrays, we ran the following experiment where we use the inhomogeneous array to detect and decode two different transmitters, one at 850nm and another at 980nm, both shining at the array at the same time and sending different data streams. A single 850nm module (module 2) would receive both signals, overlapped, and thus cannot decode them. However, by communicating with the neighboring 940nm module (module 5) that received only the 980nm signal, the 850nm module is able to decode both signals by performing basic signal processing. Similar collaborative, array-based algorithms can be developed to separate multi-user streams and decode communication in noisy environments by utilizing array spatial and wavelength diversity.
