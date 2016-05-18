@@ -32,37 +32,40 @@ To demonstrate wavelength diversity in MOWE-based arrays, we ran the following e
 As expected, some inter-array communication errors and delays might affect the measured signal especially at low sampling
 rates. However, this does not prevent the other signal from being decoded correctly most of the times. The array was sampled at 500Hz in this experiment and the transmitter signals were random streams at 1Hz and 10Hz for the 850nm and the 980nm lasers, respectively. These figures are a proof-of-concept and can be increased many folds. It is also worth noting that this simple experiment can be expanded in many directions to feature more detectors, different geometries and more wavelengths. The modified code for this experiment is hosted in `Firmware2` folder. Only modules 2 and 5 were modified. In module 1, the data transmission to PC was halted to increase array scan rate.
 
+Below is the experimental setup. An 850nm laser is supplied via fiber from a 1Hz random modulated source. The 980nm laser
+is a fixed source and is modulated via a slotted disc controlled by a servo motor. (A MOWE-based servo motor controller project can be found [here](https://github.com/OUWECAD/MOWE/wiki/Project:-Servo-Motor-Controller).) Only modules 2 & 5 are used in this array. Module 2 controls three GPIOs (TX pins of P1, P2, and P3). P1 outputs the digitized overlapping signal captured by module 2; P2 outputs the decoded 850nm signal; and P3 outputs the 980nm signal captured by module 5 and transmitted to module 2. 200 samples (array scans) are collected for each cycle, processed, filtered and then outputs are generated.
+
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/6.jpg)
 
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0000TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0000TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0001TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0001TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0002TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0002TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0003TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0003TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0004TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0004TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0005TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0005TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0007TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0007TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0008TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0008TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0009TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0009TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0010TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0010TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0011TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0011TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0012TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0012TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0013TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0013TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0014TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0014TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0015TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0015TEK.JPG)
 
-![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0016TEK.jpg)
+![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0016TEK.JPG)
