@@ -14,6 +14,8 @@ Serial port baudrate should be set to 3000000 and data is read from module 1. Th
 ![12_inhomo2](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/2.jpg)
 ![12_inhomo3](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/3.jpg)
 
+***
+
 ## Results
 The image below shows a snapshot of array measurements of the 850nm laser. As expected, only respective detectors at 850nm captured the laser. A 980nm laser was captured by both types of detectors but with different gains. The Matlab file `DetArr_12inhomo.m` is used to read captured data offline and plot graphs and record videos. 
 
@@ -39,7 +41,8 @@ is a fixed source and is modulated via a slotted disc controlled by a servo moto
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/6.jpg)
 
-Below are some captures signals along with their description and setup.
+
+Below are some captured signals along with their description and setup.
 
 ![12_inhomo4](https://github.com/OUWECAD/MOWE/blob/master/Projects/12%20Inhomogeneous%20Array/Pictures/F0000TEK.JPG)
 
