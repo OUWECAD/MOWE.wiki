@@ -28,3 +28,4 @@ In continuous rotation servos, the pulse width controls motor speed. The firmwar
 * Port can be p3, P3, p4, or P4.
 * You can define minimum and maximum pulse width (in msec) and motor full scale (in rpm) in the header file `aos_pd_tim.h`.
 * PWM frequency is set to 50 Hz and can be changed in `aos_pd_tim.c`.
+* Your motor might need some pulse width calibration. If you run the `motor port min` command and your motor is still spinning, adjust the motor potentiometer until the motor halts.
