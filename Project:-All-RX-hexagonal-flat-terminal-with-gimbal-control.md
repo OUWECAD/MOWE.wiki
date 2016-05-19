@@ -37,12 +37,12 @@ The subfolder `Mechanical` contains Solidworks parts used in this project. Feel 
 
 * `optical_table_holder_100m_quad.SLDPRT`: A four-legged (quad), 100-mm-height optical table holder. The holder is strengthened to bear the weight of the array and gimbal and the moments resulting from gimbal operation.
 
-![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Sphere%20Frame.JPG)
+![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/optical_table_holder_100m_quad.JPG)
 
 * `Support Frame 2.SLDPRT`: A frame-shaped fixture to connect the array to the gimbal.
 
-![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Sphere%20Frame.JPG)
+![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Support%2Frame%22.JPG)
 
 * `Makerbolt_gimbal.SLDPRT`: A modified, hollowed Makerbolt screw part affixed to a special casing to hold one of the gimbal motors.
 
-![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Sphere%20Frame.JPG)
+![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Makerbolt_gimbal.JPG)
