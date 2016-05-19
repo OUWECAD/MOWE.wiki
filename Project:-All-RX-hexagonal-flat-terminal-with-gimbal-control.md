@@ -20,15 +20,15 @@ The array firmware is hosted in the folder `Firmware_RX` and the gimbal controll
 ## Results
 The following video recordings represent various simple experiments using the spherical array. Click on each picture to open the video in YouTube.
 
-* [beamtrack](https://youtu.be/n7GeoK_Oi70): Optical Beam Tracking.
+* [Optical Beam Tracking](https://youtu.be/n7GeoK_Oi70): A feedback regulated system tries to center the beam on the array. The array detects a full or partial beam and calculates its center. Then, it orders the gimbal to move and match beam center with array center module.
 
 [![beamtrack](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/4.jpg)](https://youtu.be/n7GeoK_Oi70)
 
-* [smallfootprint](https://youtu.be/eFXjBKkroPU): Beam Detection & Tracking - Small Footprint.
+* [Beam Detection & Tracking - Small Footprint](https://youtu.be/eFXjBKkroPU): A test for an active beam where the footprint is small enough to cover only one module.
 
 [![smallfootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/5.jpg)](https://youtu.be/eFXjBKkroPU)
 
-* [largefootprint](https://youtu.be/daF6FfTQ-pc): Beam Detection & Tracking - Large Footprint.
+* [Beam Detection & Tracking - Large Footprint](https://youtu.be/daF6FfTQ-pc): A test for an active beam where the footprint is large enough to cover multiple modules.
 
 [![largefootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/6.jpg)](https://youtu.be/daF6FfTQ-pc)
 
