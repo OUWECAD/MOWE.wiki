@@ -22,15 +22,15 @@ The following video recordings represent various simple experiments using the sp
 
 * [beamtrack](https://youtu.be/n7GeoK_Oi70): Optical Beam Tracking.
 
-[![beamtrack](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/4.jpg)](https://youtu.be/n7GeoK_Oi70)
+[![beamtrack](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/4.jpg)](https://youtu.be/n7GeoK_Oi70)
 
 * [smallfootprint](https://youtu.be/eFXjBKkroPU): Beam Detection & Tracking - Small Footprint.
 
-[![smallfootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/5.jpg)](https://youtu.be/eFXjBKkroPU)
+[![smallfootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/5.jpg)](https://youtu.be/eFXjBKkroPU)
 
 * [largefootprint](https://youtu.be/daF6FfTQ-pc): Beam Detection & Tracking - Large Footprint.
 
-[![largefootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/6.jpg)](https://youtu.be/daF6FfTQ-pc)
+[![largefootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/6.jpg)](https://youtu.be/daF6FfTQ-pc)
 
 ## 3D Printing
 The subfolder `Mechanical` contains Solidworks parts used in this project and other projects related to spherical terminals. Feel free to modify the designs or do your own! 
