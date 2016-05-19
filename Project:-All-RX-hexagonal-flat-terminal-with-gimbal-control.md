@@ -7,7 +7,7 @@
 
 ## Project Description
 
-The 37-module flat hexagonal all-receiver array introduced earlier is integrated here with a 2-axis gimbal and a gimbal controller in an all-RX communication terminal. The gimbal acts as an active steering device or a displacement/mechanical disturbance emulator. We designed and 3D-printed special fixtures to fix the array to the gimbal and anchor both of them on an optical table. The two angle-based servo motors are controlled by a separate MOWE module that receives its commands from the array master module. The array constantly scans the FoV and reports back to a PC where the data can be viewed using the Matlab script `TerminalRX.m`. Modules' indicator LEDs are lit when the measured intensity exceeds a certain threshold. Such a terminal is useful for beam detection, tracking and visualization.
+The 37-module flat hexagonal all-receiver array introduced [earlier](https://github.com/OUWECAD/MOWE/wiki/Project:-37-module-Flat-Hexagonal-Detector-Array) is integrated here with a 2-axis gimbal and a gimbal controller in an all-RX communication terminal. The gimbal acts as an active steering device or a displacement/mechanical disturbance emulator. We designed and 3D-printed special fixtures to fix the array to the gimbal and anchor both of them on an optical table. The two angle-based servo motors are controlled by a separate MOWE module that receives its commands from the array master module. The array constantly scans the FoV and reports back to a PC where the data can be viewed using the Matlab script `TerminalRX.m`. Modules' indicator LEDs are lit when the measured intensity exceeds a certain threshold. Such a terminal is useful for beam detection, tracking and visualization.
 
 The array firmware is hosted in the folder `Firmware_RX` and the gimbal controller firmware is hosted in the folder `Firmware_Gimbal`. Below are some pictures for the terminal setup.
 
@@ -20,10 +20,17 @@ The array firmware is hosted in the folder `Firmware_RX` and the gimbal controll
 ## Results
 The following video recordings represent various simple experiments using the spherical array. Click on each picture to open the video in YouTube.
 
-* [20 sphere act1](https://youtu.be/-eBcuHMXF0g): Active user (light beam) traveling across the spherical array.
+* [beamtrack](https://youtu.be/n7GeoK_Oi70): Optical Beam Tracking.
 
-[![20 sphere act1](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/8.jpg)](https://youtu.be/-eBcuHMXF0g)
+[![beamtrack](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/4.jpg)](https://youtu.be/n7GeoK_Oi70)
 
+* [smallfootprint](https://youtu.be/eFXjBKkroPU): Beam Detection & Tracking - Small Footprint.
+
+[![smallfootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/5.jpg)](https://youtu.be/eFXjBKkroPU)
+
+* [largefootprint](https://youtu.be/daF6FfTQ-pc): Beam Detection & Tracking - Large Footprint.
+
+[![largefootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/20%20Spherical%20Detector%20Array/Pictures/6.jpg)](https://youtu.be/daF6FfTQ-pc)
 
 ## 3D Printing
 The subfolder `Mechanical` contains Solidworks parts used in this project and other projects related to spherical terminals. Feel free to modify the designs or do your own! 
