@@ -41,7 +41,7 @@ The subfolder `Mechanical` contains Solidworks parts used in this project. Feel 
 
 * `Support Frame 2.SLDPRT`: A frame-shaped fixture to connect the array to the gimbal.
 
-![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Support%2Frame%22.JPG)
+![mech1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Mechanical/Support%20Frame%202.JPG)
 
 * `Makerbolt_gimbal.SLDPRT`: A modified, hollowed Makerbolt screw part affixed to a special casing to hold one of the gimbal motors.
 
