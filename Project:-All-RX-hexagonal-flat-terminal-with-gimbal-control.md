@@ -32,6 +32,8 @@ The following video recordings represent various experiments using this terminal
 
 [![largefootprint](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/6.jpg)](https://youtu.be/daF6FfTQ-pc)
 
+***
+
 ## 3D Printing
 The subfolder `Mechanical` contains Solidworks parts used in this project. Feel free to modify the designs or do your own! 
 
