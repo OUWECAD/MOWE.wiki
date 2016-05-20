@@ -26,15 +26,15 @@ The array firmware is hosted in the folder `Firmware_TR` and the gimbal controll
 
 ## Connection
 
-* Master module P6 >> MPU6050 I2C (TX >> SCL, RX >> SDA)
+* Master module P6 >> MPU6050 I2C (TX >> SCL, RX >> SDA, I2C 100KHz)
 
 * Master module P1 >> PC (921600 baudrate)
 
 * Master module P5 >> Servo controller module P1 (921600 baudrate)
 
-* Servo controller module P3 >> Yaw servo motor
+* Servo controller module P3 TX >> Yaw servo motor (PWM)
 
-* Servo controller module P4 >> Pitch servo motor
+* Servo controller module P4 TX >> Pitch servo motor (PWM)
 
 ***
 
