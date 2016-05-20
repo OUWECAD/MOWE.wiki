@@ -1,5 +1,6 @@
 ##Table of Contents
 **[Project Description](#project-description)**  
+**[Connection](#connection)**  
 **[Results](#results)**   
 **[3D Printing](#3d-printing)**   
 
@@ -14,6 +15,18 @@ The array firmware is hosted in the folder `Firmware_RX` and the gimbal controll
 ![20_sph6](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/1.jpg)
 ![20_sph7](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/2.jpg)
 ![20_sph1](https://github.com/OUWECAD/MOWE/blob/master/Projects/All%20RX%20Terminal%2BGimbal/Pictures/3.jpg)
+
+***
+
+## Connection
+
+* Master module P1 >> PC (921600 baudrate)
+
+* Master module P5 >> Servo controller module P1
+
+* Servo controller module P3 >> Yaw servo motor
+
+* Servo controller module P4 >> Pitch servo motor
 
 ***
 
