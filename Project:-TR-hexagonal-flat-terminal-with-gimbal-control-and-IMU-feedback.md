@@ -1,5 +1,6 @@
 ##Table of Contents
 **[Project Description](#project-description)**  
+**[Connection](#connection)** 
 **[Results](#results)**    
 
 ***
@@ -20,6 +21,20 @@ The array firmware is hosted in the folder `Firmware_TR` and the gimbal controll
 ![20_sph7](https://github.com/OUWECAD/MOWE/blob/master/Projects/TR%20Terminal%2BGimbal%2BIMU/Pictures/2.jpg)
 ![20_sph1](https://github.com/OUWECAD/MOWE/blob/master/Projects/TR%20Terminal%2BGimbal%2BIMU/Pictures/3.jpg)
 ![20_sph1](https://github.com/OUWECAD/MOWE/blob/master/Projects/TR%20Terminal%2BGimbal%2BIMU/Pictures/4.jpg)
+
+***
+
+## Connection
+
+* Master module P6 >> MPU6050 I2C (TX >> SCL, RX >> SDA)
+
+* Master module P1 >> PC
+
+* Master module P5 >> Servo controller module P1
+
+* Servo controller module P3 >> Yaw servo motor
+
+* Servo controller module P4 >> Pitch servo motor
 
 ***
 
