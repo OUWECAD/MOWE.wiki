@@ -1,7 +1,7 @@
 ##Table of Contents
 **[Project Description](#project-description)**  
-**[Connection](#connection)** 
-**[Results](#results)**    
+**[Connection](#connection)**  
+**[Results](#results)** 
 
 ***
 
