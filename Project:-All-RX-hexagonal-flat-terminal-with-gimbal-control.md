@@ -22,11 +22,11 @@ The array firmware is hosted in the folder `Firmware_RX` and the gimbal controll
 
 * Master module P1 >> PC (921600 baudrate)
 
-* Master module P5 >> Servo controller module P1
+* Master module P5 >> Servo controller module P1 (921600 baudrate)
 
-* Servo controller module P3 >> Yaw servo motor
+* Servo controller module P3 TX >> Yaw servo motor (PWM)
 
-* Servo controller module P4 >> Pitch servo motor
+* Servo controller module P4 >> Pitch servo motor (PWM)
 
 ***
 
