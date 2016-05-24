@@ -1,11 +1,18 @@
 ##Table of Contents
-**[Firmware Overview](#firmware-overview)**  
-**[Compiling with Keil uVision](#compiling-with-keil-uvision)**  
-**[Array Operating System](#array-operating-system)**   
-**[Command Line Parser](#command-line-parser)**  
-**[Direct Memory Access Streams](#direct-memory-access-streams)**  
+
+**[AOS Firmware](#aos-firmware)**  
+* **[Firmware Overview](#firmware-overview)**  
+* **[Compiling with Keil uVision](#compiling-with-keil-uvision)**  
+* **[Array Operating System](#array-operating-system)**   
+* **[Command Line Parser](#command-line-parser)**  
+* **[Direct Memory Access Streams](#direct-memory-access-streams)**  
+
+**[AOS+FreeRTOS](#aos+freertos-firmware)**  
 
 ***
+
+# AOS Firmware
+There are two versions of MOWE firmware. The old one, called _AOS_, is not based on a real-time operating system (RTOS) and is hosted in the folder `Firmware/No RTOS`. The AOS firmware is more comprehensive, having more CLP commands and inter-array communication routines. However, it is poor in multitasking and multithreading. Below is a detailed description of this version.
 
 ## Firmware Overview
 MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. The firmware is separated into four layers detailed in the following figure:
@@ -117,3 +124,6 @@ Available streams include:
 | 4 | DMA1_Channel6 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
 | 5 | DMA2_Channel2 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
 | 6 | DMA2_Channel3 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
+
+# AOS+FreeRTOS Firmware
+The new version of MOWE firmware is called `AOS+FreeRTOS` and is based on the famous open-source real-time operating system [FreeRTOS](http://www.freertos.org/). The used FreeRTOS version is V8.2.1. This firmware also makes use of a modified version of the command line interface (CLI) module provided by FreeRTOS to facilitate user interaction (replacing the old CLP). The AOS+FreeRTOS firmware is hosted in the folder `Firmware/RTOS`.
