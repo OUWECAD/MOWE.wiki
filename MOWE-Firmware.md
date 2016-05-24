@@ -7,7 +7,7 @@
 * **[Command Line Parser](#command-line-parser)**  
 * **[Direct Memory Access Streams](#direct-memory-access-streams)**  
 
-**[AOS+FreeRTOS](#aos+freertos-firmware)**  
+**[AOS+FreeRTOS](#aosfreertos-firmware)**  
 
 ***
 
