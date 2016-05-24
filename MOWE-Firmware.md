@@ -20,7 +20,7 @@ MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. 
 
 ![Firmware Overview](https://github.com/OUWECAD/MOWE/blob/master/Documentation/Images/overview.png)
 
-For a list of all firmware routines and their functionality and status, please check this [page](https://github.com/OUWECAD/MOWE/wiki/Firmware-Routines). There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found [here](https://github.com/OUWECAD/MOWE/wiki/Updating-and-Debugging-Firmware).
+For a list of all firmware routines and their functionality and status, please check this [page](https://github.com/OUWECAD/MOWE/wiki/Firmware-Routines---AOS-Firmware). There are multiple methods to update module firmware, ranging from basic in-application programming (IAP) to real-time debugging. A step-by-step guide can be found [here](https://github.com/OUWECAD/MOWE/wiki/Updating-and-Debugging-Firmware).
 
 ### Compiling with Keil uVision 
 Keil uVision is a powerful ARM development IDE. You can download an evaluation version [here](https://www.keil.com/download/product/) by choosing MDK-ARM. Please note that the evaluation version is locked to 32kb code size and cannot compile or debug current MOWE firmware with all its features enabled. You can still view all the files, however. Alternatively, you can use a lower-end, free ARM compiler and IDE like [CooCox CoIDE](http://www.coocox.org/). Follow these steps to compile the project in uVision successfully:
