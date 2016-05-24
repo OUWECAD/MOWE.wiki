@@ -58,10 +58,15 @@ MOWE Firmware wiki can be found [here](https://github.com/OUWECAD/MOWE/wiki/MOWE
 - **[MOWE Automatic Topology Generator](https://github.com/OUWECAD/MOWE/wiki/MOWE-Automatic-Topology-Generator) (ATG)**
 
 ## MOWE Projects
-- 37-module hexagonal flat detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-37-module-Flat-Hexagonal-Detector-Array)).
-- 20-module spherical detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-20-module-Spherical-Detector-Array))
-- Optical Indoor Localization using MOWE, University of Tulsa, Capstone project Fall 2015. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Optical-Indoor-Localization-using-MOWE)).
-- Testing maximum inter-array speed using DMA streams ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Testing-Inter-Array-Streaming-Speed)).
+- TR hexagonal flat terminal with gimbal control and IMU feedback. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-TR-hexagonal-flat-terminal-with-gimbal-control-and-IMU-feedback))
+- All-RX hexagonal flat terminal with gimbal control. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-All-RX-hexagonal-flat-terminal-with-gimbal-control))
+- Servo motor controller. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Servo-Motor-Controller))
+- MOWE optical relay, University of Tulsa, senior design project Spring 2016. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-MOWE-Optical-Relay))
+- Tube detector array-3 rings. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Tube-Detector-Array-3-rings))
+- 12-module optically inhomogeneous detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-12-module-Optically-inhomogeneous-Detector-Array))
+- 37-module hexagonal flat detector array. ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-37-module-Flat-Hexagonal-Detector-Array))
+- Omnidirectional optical probe (20-module spherical detector array). ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-20-module-Spherical-Detector-Array))
+- Testing maximum inter-array speed using DMA streams ([here](https://github.com/OUWECAD/MOWE/wiki/Project:-Testing-Inter-Array-Streaming-Speed))
 
 
 For a step-by-step guide about creating a new detector array deign, check this [page](https://github.com/OUWECAD/MOWE/wiki/Firmware-Design-for-a-Detector-Array).
