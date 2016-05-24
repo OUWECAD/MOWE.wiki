@@ -12,7 +12,7 @@
 ***
 
 # AOS Firmware
-There are two versions of MOWE firmware. The old one, called _AOS_, is not based on a real-time operating system (RTOS) and is hosted in the folder `Firmware/No RTOS`. The AOS firmware is more comprehensive, having more CLP commands and inter-array communication routines. However, it is poor in multitasking and multithreading. Below is a detailed description of this version.
+There are two versions of MOWE firmware. The old one, called _AOS_, is not based on a real-time operating system (RTOS) and is hosted in the folder `Firmware/No RTOS`. The AOS firmware is more comprehensive, having more CLP commands and inter-array communication routines. However, it is poor in multitasking and multithreading. Default baudrate for AOS firmware is 115200. Below is a detailed description of this version.
 
 ## Firmware Overview
 MOWE firmware is written in embedded C (C99) language using Keil uVision 5 IDE. The firmware is separated into four layers detailed in the following figure:
@@ -126,4 +126,39 @@ Available streams include:
 | 6 | DMA2_Channel3 | UART RX (921600/921600) | PER > MEM | Byte, Byte | Circular | No |
 
 # AOS+FreeRTOS Firmware
-The new version of MOWE firmware is called `AOS+FreeRTOS` and is based on the famous open-source real-time operating system [FreeRTOS](http://www.freertos.org/). The used FreeRTOS version is V8.2.1. This firmware also makes use of a modified version of the command line interface (CLI) module provided by FreeRTOS to facilitate user interaction (replacing the old CLP). The AOS+FreeRTOS firmware is hosted in the folder `Firmware/RTOS`.
+The new version of MOWE firmware is called `AOS+FreeRTOS` and is based on the famous open-source real-time operating system [FreeRTOS](http://www.freertos.org/). The used FreeRTOS version is V8.2.1. This firmware also makes use of a modified version of the command line interface (CLI) module provided by FreeRTOS to facilitate user interaction (replacing the old CLP). The AOS+FreeRTOS firmware is hosted in the folder `Firmware/RTOS`. Default baudrate for AOS firmware is 3000000.
+
+## RTOS Threads
+The AOS+FreeRTOS firmware defines 8 threads or tasks (7 in case of pentagons):
+* The DefaultTask: can be used for signaling.
+
+* Port tasks (P1Task, P2Task, P3Task, P4Task, P5Task and P6Task): used to handle communication through ports.
+
+* The FrontEndTask: can be used to run user programs and is given a higher priority.
+
+Note that default version of the AOS+FreeRTOS does not use DMAs. However, many of the available projects that use AOS+FreeRTOS define and use DMAs for various applications. 
+
+## Available CLI Commands
+
+| Command | Use | Description | Shortcut | Status | 
+| ------- | --- | ----------- | -------- | ------ | 
+| **help** | `help` | List available commands. | - | Ready |
+| **Run-time-stats** | `run-time-stats` | Display a table showing how much processing time each FreeRTOS task has used. | - | Ready  |
+| **Run-stats** | `run-stats` | Display a table showing the state of each FreeRTOS task. | - | Ready  |
+| **ping** | `ping` | Ping a module. | - | Ready  |
+| **sample** | `sample` | Sample a receiver module. | - | Ready  |
+| **update** | `update` | Put the module in bootloader mode to update its firmware. | - | Ready  |
+
+**Notes**:
+
+* Press `enter` to re-execute the last command.
+
+* Do not activate _Half Duplex_ and _newLine mode_ in RealTerm. The CLI firmware will automatically echo typed characters
+
+* You can put RealTerm in `Ansi` mode and use the `backspace` key to delete and correct previous characters. 
+
+* Many projects define their own additional commands to setup parameters or run specific demos.
+
+* In the current AOS+FreeRTOS version, CLI commands are only executed locally and cannot execute on remote modules. 
+
+* You need to include the identifier `me` in some commands but it's currently not processed. Please check the code details in the file `aos_cli.c`.
