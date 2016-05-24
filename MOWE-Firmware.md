@@ -8,6 +8,8 @@
 * **[Direct Memory Access Streams](#direct-memory-access-streams)**  
 
 **[AOS+FreeRTOS](#aosfreertos-firmware)**  
+* **[RTOS Threads](#rtos-threads)**  
+* **[Available CLI Commands](#available-cli-commands)**  
 
 ***
 
@@ -142,12 +144,12 @@ Note that default version of the AOS+FreeRTOS does not use DMAs. However, many o
 
 | Command | Use | Description | Shortcut | Status | 
 | ------- | --- | ----------- | -------- | ------ | 
-| **help** | `help` | List available commands. | - | Ready |
-| **Run-time-stats** | `run-time-stats` | Display a table showing how much processing time each FreeRTOS task has used. | - | Ready  |
-| **Run-stats** | `run-stats` | Display a table showing the state of each FreeRTOS task. | - | Ready  |
-| **ping** | `ping` | Ping a module. | - | Ready  |
-| **sample** | `sample` | Sample a receiver module. | - | Ready  |
-| **update** | `update` | Put the module in bootloader mode to update its firmware. | - | Ready  |
+| **help** | `help` | List available commands. (No parameters) | - | Ready |
+| **run-time-stats** | `run-time-stats` | Display a table showing how much processing time each FreeRTOS task has used. (No parameters) | - | Ready  |
+| **run-stats** | `run-stats` | Display a table showing the state of each FreeRTOS task. (No parameters) | - | Ready  |
+| **ping** | `ping` | Ping a module. (1 parameter) | - | Ready  |
+| **sample** | `sample` | Sample a receiver module. (1 parameter) | - | Ready  |
+| **update** | `update` | Put the module in bootloader mode to update its firmware. (1 parameter) | - | Ready  |
 
 **Notes**:
 
