@@ -81,7 +81,7 @@ The command line parser (CLP) processes user input from a serial terminal and ex
   * The keyword `me` which means the current module.
   * The keyword `all` which means all possible modules. When a command is front-end-specific, the keyword `all` means all transmitters or all receivers.
 
-A detailed list of all CLP commands and their coefficients can be found [here](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands).
+A detailed list of all CLP commands and their coefficients can be found [here](https://github.com/OUWECAD/MOWE/wiki/CLP-Commands---AOS-Firmware).
 
 ## Direct Memory Access Streams
 The AOS provides access to multiple DMA streams. They differ in properties and share the available DMA channels on the STM32F091 MCU. This section provides all needed information to manage and use these streams. Note that once a DMA channel is used in one of the streams, it cannot be used for another one.
